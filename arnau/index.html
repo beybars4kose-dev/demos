@@ -72,8 +72,9 @@ section{position:relative}
 .burger span{display:block;width:18px;height:1.5px;background:var(--ink);position:relative}
 .burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:1.5px;background:var(--ink)}
 .burger span::before{top:-6px}.burger span::after{top:6px}
-.sheet{position:fixed;inset:0;z-index:60;background:var(--ivory);padding:22px var(--pad) 32px;display:flex;flex-direction:column;transform:translateY(-102%);transition:transform .45s cubic-bezier(.7,0,.2,1)}
-.sheet.open{transform:none}
+.sheet{position:fixed;inset:0;z-index:60;background:var(--ivory);padding:22px var(--pad) 32px;display:flex;flex-direction:column;overflow-y:auto;visibility:hidden;transform:translateY(-102%);transition:transform .45s cubic-bezier(.7,0,.2,1),visibility 0s linear .45s}
+.sheet.open{transform:none;visibility:visible;transition:transform .45s cubic-bezier(.7,0,.2,1)}
+@media (min-width:1025px){.sheet{display:none}}
 .sheet-top{display:flex;justify-content:space-between;align-items:center}
 .sheet-close{width:46px;height:46px;border-radius:12px;border:1.5px solid var(--line);font-size:26px;line-height:1}
 .sheet nav{display:flex;flex-direction:column;margin-top:34px}
