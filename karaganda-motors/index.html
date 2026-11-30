@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Karaganda Motors — СТО в Караганде, ремонт любой сложности</title>
+<meta name="description" content="Karaganda Motors — автосервис на ул. Терешковой, 1/1 в Караганде. Двигатель, КПП, ходовая, тормоза, шиномонтаж, диагностика. Ежедневно 10:00–22:00. Kaspi Red и Kaspi рассрочка.">
+<meta name="theme-color" content="#f2f1ed">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-40 -200 730 730'%3E%3Crect x='-40' y='-200' width='730' height='730' rx='150' fill='%23f2f1ed'/%3E%3Cg fill='none' stroke='%232a2b2e' stroke-width='40'%3E%3Cpath d='M298,6 C250,90 150,150 30,156'/%3E%3Cpath d='M30,166 C150,170 242,232 272,318'/%3E%3Cpath d='M326,0 C326,150 420,240 478,294 C536,240 630,150 630,0'/%3E%3C/g%3E%3Cg fill='%232a2b2e'%3E%3Crect width='35' height='324'/%3E%3Crect x='307' width='35' height='324'/%3E%3Crect x='614' width='35' height='324'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Tektur:wght@500;600;700&family=Manrope:wght@200..800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --sun:#ffd60a;--sun2:#f2c200;--red:#ff3b3b;--kaspi:#f14635;--night:#111215;--paper:#f2f1ed; --paper2:#e8e7e2; --paper3:#dedcd6; --card:#fbfaf8;
+  --ink:#131417; --graphite:#26272b; --steel:#6c6d71; --mute:#8a8a8c;
+  --line:rgba(19,20,23,.12); --line2:rgba(19,20,23,.22);
+  --chrome:linear-gradient(100deg,#1b1c1f 0%,#55565b 38%,#9a9b9f 52%,#3a3b3f 70%,#1b1c1f 100%);
+  --disp:'Tektur','Arial Narrow',sans-serif; --body:'Manrope',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+  --pad:clamp(20px,4vw,64px); --max:1360px; --cut:14px;
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:var(--sun);color:var(--ink)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.chrome-t{background:var(--chrome);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 9s ease-in-out infinite}
+@keyframes sheen{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+
+/* ---------- buttons: chamfered plates ---------- */
+.plate{--h:56px;position:relative;display:inline-flex;align-items:center;gap:14px;height:var(--h);padding:0 26px 0 22px;font-weight:700;font-size:15px;letter-spacing:.01em;clip-path:polygon(0 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,var(--cut) 100%,0 calc(100% - var(--cut)));isolation:isolate;overflow:hidden;white-space:nowrap;transition:color .45s var(--ease)}
+.plate svg{width:20px;height:20px;flex:none}
+.plate .k{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.1em;opacity:.55;padding-left:14px;border-left:1px solid currentColor;margin-left:4px}
+.plate:after{content:"";position:absolute;inset:0;z-index:-1;transform:translateY(101%);transition:transform .55s var(--ease)}
+.plate:hover:after{transform:none}
+.plate--ink{background:var(--ink);color:var(--paper)}
+.plate--ink:after{background:#3a3b40}
+.plate--line{color:var(--ink);background:transparent}
+.plate--line:before{content:"";position:absolute;inset:0;background:currentColor;z-index:1;pointer-events:none;clip-path:polygon(evenodd,0 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,var(--cut) 100%,0 calc(100% - var(--cut)),0 0,1.5px 1.5px,1.5px calc(100% - var(--cut) - .6px),calc(var(--cut) + .6px) calc(100% - 1.5px),calc(100% - 1.5px) calc(100% - 1.5px),calc(100% - 1.5px) calc(var(--cut) + .6px),calc(100% - var(--cut) - .6px) 1.5px,1.5px 1.5px)}
+.plate--line:after{background:var(--ink)}
+.plate--line:hover{color:var(--paper)}
+.plate--line:hover:before{opacity:0}
+.plate--light{background:var(--paper);color:var(--ink)}
+.plate--light:after{background:#fff}
+
+/* ---------- header ---------- */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:100;transition:background .4s,box-shadow .4s,transform .5s var(--ease)}
+.hdr.is-solid{background:rgba(242,241,237,.86);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 1px 0 var(--line)}
+.hdr__in{display:flex;align-items:center;justify-content:space-between;height:84px;gap:24px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand svg{width:58px;height:auto}
+.brand__w{font-family:var(--body);font-weight:500;font-size:11px;letter-spacing:.42em;line-height:1.35;text-transform:uppercase;color:var(--graphite)}
+.brand__w b{display:block;font-weight:600;font-size:13.5px;letter-spacing:.44em}
+.nav{display:flex;gap:30px}
+.nav a{position:relative;font-size:14px;font-weight:600;padding:6px 0;color:var(--graphite)}
+.nav a sup{font-family:var(--mono);font-size:9px;font-weight:500;color:var(--mute);margin-left:3px;vertical-align:top;position:relative;top:-2px}
+.nav a:after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1.5px;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.nav a:hover:after{transform:scaleX(1);transform-origin:left}
+.hdr__act{display:flex;align-items:center;gap:20px}
+.hdr__tel{display:flex;flex-direction:column;align-items:flex-end;line-height:1.2}
+.hdr__tel span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--mute);text-transform:uppercase}
+.hdr__tel a{font-weight:700;font-size:15px;letter-spacing:.01em}
+.hdr .plate{--h:46px;font-size:14px;padding:0 20px 0 16px;--cut:11px}
+.burger{display:none;width:46px;height:46px;position:relative;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px));background:var(--ink)}
+.burger i{position:absolute;left:13px;right:13px;height:1.5px;background:var(--paper);transition:transform .4s var(--ease),opacity .3s}
+.burger i:nth-child(1){top:18px}.burger i:nth-child(2){top:23px;right:19px}.burger i:nth-child(3){top:28px}
+.menu-open .burger i:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-open .burger i:nth-child(2){opacity:0}
+.menu-open .burger i:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.mmenu{position:fixed;inset:0;z-index:90;background:var(--paper);padding:110px var(--pad) 40px;display:flex;flex-direction:column;justify-content:space-between;clip-path:inset(0 0 100% 0);transition:clip-path .7s var(--ease);visibility:hidden}
+.menu-open .mmenu{clip-path:inset(0 0 0 0);visibility:visible}
+.mmenu nav a{display:flex;align-items:baseline;gap:14px;font-family:var(--disp);font-weight:600;font-size:clamp(30px,8vw,44px);text-transform:uppercase;line-height:1.25;border-bottom:1px solid var(--line);padding:10px 0}
+.mmenu nav a span{font-family:var(--mono);font-size:11px;color:var(--mute);font-weight:500}
+.mmenu__b{display:grid;gap:10px}
+.mmenu__b .plate{justify-content:center;width:100%}
+
+/* ---------- hero ---------- */
+.hero{padding-top:128px;position:relative}
+.hero__grid{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:end}
+.eyebrow{display:flex;align-items:center;gap:14px;color:var(--steel);margin-bottom:28px}
+.eyebrow i{width:48px;height:1px;background:var(--line2)}
+.h1{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:clamp(46px,8.2vw,128px);line-height:.9;letter-spacing:-.015em}
+.h1 .ln{display:block;overflow:hidden;padding-bottom:.04em}
+.h1 .ln>span{display:inline-block;transform:translateY(105%);transition:transform 1.1s var(--ease)}
+.is-in .h1 .ln>span,.h1.is-in .ln>span{transform:none}
+.h1 .ln:nth-child(2)>span{transition-delay:.09s}.h1 .ln:nth-child(3)>span{transition-delay:.18s}
+.h1 .ind{display:inline-block;width:.5em}
+.hero__side{padding-bottom:10px}
+.hero__lead{font-size:17.5px;line-height:1.6;color:#3b3c40;max-width:440px;margin-bottom:30px}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.rate{display:flex;align-items:center;gap:18px;padding-top:24px;border-top:1px solid var(--line)}
+.rate__n{font-family:var(--disp);font-weight:600;font-size:52px;line-height:1}
+.rate__s{display:flex;gap:3px;margin-bottom:6px}
+.rate__s svg{width:15px;height:15px;fill:var(--sun);stroke:var(--ink);stroke-width:1.4;stroke-linejoin:round}
+.rate__t{font-size:13.5px;line-height:1.4;color:#4a4b4f}
+.rate__t b{color:var(--ink)}
+.stage{position:relative;margin-top:56px}
+.stage__frame{position:relative;height:clamp(380px,62vh,680px);clip-path:polygon(0 0,calc(100% - 44px) 0,100% 44px,100% 100%,44px 100%,0 calc(100% - 44px));overflow:hidden;background:#2a2b2e}
+.stage__frame img{position:absolute;inset:-8% 0 0 0;width:100%;height:116%;object-fit:cover;transform:scale(1.12);transition:transform 2.4s var(--ease);will-change:transform}
+.is-in .stage__frame img{transform:scale(1)}
+.stage__frame:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,13,.0) 40%,rgba(10,11,13,.7) 100%)}
+.stage__curtain{position:absolute;inset:0;background:var(--paper);z-index:3;transform-origin:top;transition:transform 1.3s var(--ease) .25s}
+.is-in .stage__curtain{transform:scaleY(0)}
+.facts{position:absolute;left:0;right:0;bottom:0;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);color:#f2f1ed}
+.facts>div{padding:26px 28px 30px;border-left:1px solid rgba(242,241,237,.18)}
+.facts>div:first-child{border-left:0;padding-left:44px}
+.facts .mono{font-size:10.5px;opacity:.6;display:block;margin-bottom:8px}
+.facts strong{font-family:var(--disp);font-weight:500;font-size:clamp(15px,1.45vw,21px);letter-spacing:.01em;line-height:1.2;display:block}
+.coord{position:absolute;right:-30px;top:50%;transform:translateY(-50%) rotate(90deg);transform-origin:center;color:var(--mute);font-size:10.5px;white-space:nowrap}
+.tick{position:absolute;width:18px;height:18px;border-color:var(--ink);border-style:solid;border-width:0;pointer-events:none}
+.tick--tl{left:-10px;top:-10px;border-top-width:1.5px;border-left-width:1.5px}
+.tick--br{right:-10px;bottom:-10px;border-bottom-width:1.5px;border-right-width:1.5px}
+
+/* ---------- marquee ---------- */
+.brands{margin-top:72px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;align-items:center}
+.brands__lbl{padding:22px 28px 22px var(--pad);border-right:1px solid var(--line);color:var(--steel);max-width:260px;line-height:1.5;font-size:11px}
+.mq{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq__t{display:flex;width:max-content;animation:mq 42s linear infinite}
+.mq__t span{font-family:var(--disp);font-weight:500;font-size:clamp(22px,2.4vw,34px);text-transform:uppercase;color:#a3a3a3;padding:0 30px;display:flex;align-items:center;gap:60px;white-space:nowrap;transition:color .3s}
+.mq__t span:after{content:"";width:7px;height:7px;background:var(--paper3);transform:rotate(45deg)}
+.mq:hover .mq__t{animation-play-state:paused}
+.mq__t span:hover{color:var(--ink)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+.sec{padding:clamp(80px,11vw,150px) 0}
+.shead{display:grid;grid-template-columns:200px 1fr auto;gap:30px;align-items:end;margin-bottom:clamp(40px,5vw,64px)}
+.shead .mono{color:var(--steel);display:flex;gap:10px;align-items:center;padding-bottom:12px}
+.shead .mono b{color:var(--ink);font-weight:500}
+.h2{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:clamp(34px,5vw,72px);line-height:.95;letter-spacing:-.01em}
+.h2 em{font-style:normal;color:var(--mute)}
+.shead p{max-width:340px;color:#4a4b4f;font-size:15px;padding-bottom:6px}
+.rv{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.is-in{opacity:1;transform:none}
+.rv-d1{transition-delay:.08s}.rv-d2{transition-delay:.16s}.rv-d3{transition-delay:.24s}
+.clip{position:relative;overflow:hidden}
+.clip:before{content:"";position:absolute;inset:-1px;background:var(--paper);z-index:3;transform-origin:50% 0;transition:transform 1.25s var(--ease);pointer-events:none}
+.clip.is-in:before{transform:scaleY(0)}
+.clip img{transform:scale(1.15);transition:transform 1.8s var(--ease)}
+.clip.is-in img{transform:scale(1)}
+
+/* ---------- about ---------- */
+.about__trio{display:grid;grid-template-columns:1fr 1.05fr 1fr;gap:16px;align-items:stretch}
+.ph{position:relative;overflow:hidden;background:var(--paper3)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.about__trio .ph{aspect-ratio:3/4;height:100%}
+.about__trio .ph:first-child{clip-path:polygon(0 0,100% 0,100% 100%,30px 100%,0 calc(100% - 30px))}
+.about__trio .ph:last-child{clip-path:polygon(0 0,calc(100% - 30px) 0,100% 30px,100% 100%,0 100%)}
+.about__trio .ph .cap{position:absolute;left:16px;bottom:16px;right:16px;color:#fff;z-index:2;font-size:10.5px;display:flex;justify-content:space-between}
+.about__trio .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(0,0,0,.55))}
+.about__card{background:var(--card);padding:clamp(28px,3vw,44px);display:flex;flex-direction:column;justify-content:space-between;gap:28px;box-shadow:inset 0 0 0 1px var(--line)}
+.about__card h3{font-family:var(--disp);font-weight:600;font-size:clamp(24px,2.4vw,34px);line-height:1.05;text-transform:uppercase}
+.about__card p{color:#3f4044;font-size:15.5px}
+.about__card p+p{margin-top:12px}
+.about__card .note{display:flex;gap:12px;align-items:flex-start;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:#4a4b4f}
+.about__card .note svg{width:18px;height:18px;flex:none;margin-top:3px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:16px;border-top:1px solid var(--line2)}
+.stats>div{padding:28px 24px 6px 0;border-right:1px solid var(--line)}
+.stats>div+div{padding-left:28px}
+.stats>div:last-child{border-right:0}
+.stats .n{font-family:var(--disp);font-weight:600;font-size:clamp(40px,4.6vw,66px);line-height:1;letter-spacing:-.02em;display:flex;align-items:baseline;gap:4px}
+.stats .n small{font-size:.45em;color:var(--mute)}
+.stats .l{font-size:13.5px;color:#55565a;margin-top:10px;line-height:1.45}
+
+/* ---------- services ---------- */
+.svc{background:var(--paper2)}
+.svc__grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.sc{position:relative;overflow:hidden;background:#1d1e21;color:#f2f1ed;display:flex;flex-direction:column;justify-content:flex-end;min-height:340px;isolation:isolate}
+.sc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease),filter .8s;filter:grayscale(.35) contrast(1.05)}
+.sc:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,15,17,.05) 25%,rgba(14,15,17,.88) 100%)}
+.sc:hover img{transform:scale(1.06);filter:none}
+.sc__b{padding:26px 28px 28px}
+.sc__top{position:absolute;top:22px;left:28px;right:22px;display:flex;justify-content:space-between;align-items:center}
+.sc__top .mono{font-size:10.5px;opacity:.75}
+.sc__px{font-family:var(--mono);font-size:11px;letter-spacing:.06em;background:rgba(242,241,237,.94);color:var(--ink);padding:7px 11px;clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,0 100%)}
+.sc h3{font-family:var(--disp);font-weight:600;font-size:clamp(26px,2.6vw,38px);text-transform:uppercase;line-height:1;margin-bottom:12px}
+.sc ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:rgba(242,241,237,.82)}
+.sc li{display:flex;align-items:center;gap:8px}
+.sc li:before{content:"";width:5px;height:5px;background:currentColor;transform:rotate(45deg);opacity:.7}
+.sc--a{grid-column:span 7;min-height:520px}
+.sc--b{grid-column:span 5;min-height:520px}
+.sc--c,.sc--d,.sc--e{grid-column:span 4}
+.spec{margin-top:16px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);display:grid;grid-template-columns:280px 1fr}
+.spec__h{padding:30px;border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.spec__h h4{font-family:var(--disp);font-weight:600;font-size:24px;text-transform:uppercase;line-height:1.05}
+.spec__h p{font-size:14px;color:#55565a}
+.spec__l{display:grid;grid-template-columns:1fr 1fr}
+.spec__l>div{display:grid;grid-template-columns:44px 1fr;gap:4px 10px;padding:22px 26px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);transition:background .35s}
+.spec__l>div:hover{background:var(--paper)}
+.spec__l>div:nth-child(2n){border-right:0}
+.spec__l>div:nth-last-child(-n+2){border-bottom:0}
+.spec__l .mono{color:var(--mute);font-size:11px;padding-top:4px;grid-row:span 2}
+.spec__l b{font-weight:700;font-size:16px;display:block}
+.spec__l span:not(.mono){grid-column:2;font-size:13.5px;color:#5a5b5f;line-height:1.45}
+
+/* ---------- why ---------- */
+.why__grid{display:grid;grid-template-columns:1fr minmax(300px,420px) 1fr;gap:clamp(24px,4vw,60px);align-items:center}
+.why__col{display:grid;gap:clamp(28px,3.4vw,46px)}
+.wi{position:relative;padding-top:22px;border-top:1px solid var(--line2)}
+.why__col--l .wi{text-align:right}
+.wi .mono{color:var(--mute);font-size:11px;position:absolute;top:22px}
+.why__col--l .wi .mono{left:0}.why__col--r .wi .mono{right:0}
+.wi h3{font-family:var(--disp);font-weight:600;font-size:clamp(20px,1.8vw,25px);text-transform:uppercase;line-height:1.1;margin-bottom:10px}
+.wi q{display:block;font-size:15px;line-height:1.55;color:#3f4044;quotes:"«" "»"}
+.wi cite{display:block;margin-top:10px;font-style:normal;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.orb{position:relative;aspect-ratio:1;width:100%}
+.orb__img{position:absolute;inset:13%;border-radius:50%;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.45)}
+.orb__img img{width:100%;height:100%;object-fit:cover;transform:scale(1.15)}
+.orb__ring{position:absolute;inset:0;animation:spin 38s linear infinite}
+.orb__ring text{font-family:var(--mono);font-size:10.6px;letter-spacing:.34em;fill:var(--steel);text-transform:uppercase}
+.orb__line{position:absolute;inset:6.5%;border-radius:50%;border:1px dashed var(--line2)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.orb__badge{position:absolute;right:2%;bottom:10%;background:var(--ink);color:var(--paper);padding:14px 18px;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px));text-align:center}
+.orb__badge b{font-family:var(--disp);font-weight:600;font-size:30px;line-height:1;display:block}
+.orb__badge span{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;opacity:.7;text-transform:uppercase}
+
+/* ---------- process ---------- */
+.proc{background:var(--paper2)}
+.steps{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.steps__bar{position:absolute;left:0;right:0;top:0;height:2px;background:var(--line)}
+.steps__bar i{position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(0);transition:transform .2s linear}
+.st{padding:44px 30px 10px 0;position:relative}
+.st+.st{padding-left:30px;border-left:1px solid var(--line)}
+.st:before{content:"";position:absolute;top:-5px;left:0;width:12px;height:12px;background:var(--paper2);border:2px solid var(--ink);transform:rotate(45deg)}
+.st+.st:before{left:-6px}
+.st__n{font-family:var(--disp);font-weight:700;font-size:clamp(64px,7vw,108px);line-height:.9;color:transparent;-webkit-text-stroke:1.2px var(--steel);margin-bottom:22px}
+.st h3{font-family:var(--disp);font-weight:600;font-size:22px;text-transform:uppercase;margin-bottom:10px}
+.st p{font-size:15px;color:#46474b;max-width:280px}
+.st a{border-bottom:1px solid var(--ink);font-weight:600}
+
+/* ---------- kaspi ---------- */
+.pay{position:relative;background:var(--ink);color:var(--paper);clip-path:polygon(0 0,calc(100% - 50px) 0,100% 50px,100% 100%,50px 100%,0 calc(100% - 50px));display:grid;grid-template-columns:1.1fr .9fr;overflow:hidden}
+.pay__l{padding:clamp(36px,5vw,72px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.pay__l .mono{color:#9c9da1;display:block;margin-bottom:24px}
+.pay h2{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:clamp(34px,4.6vw,66px);line-height:.95;margin-bottom:22px}
+.pay h2 span{display:block}
+.pay p{color:#b9babd;max-width:460px;font-size:16px;margin-bottom:30px}
+.pay__r{position:relative;border-left:1px solid rgba(242,241,237,.12);padding:clamp(36px,5vw,72px) clamp(28px,4vw,60px);display:flex;flex-direction:column;justify-content:center;gap:14px}
+.pay__r:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 60% at 80% 20%,rgba(255,255,255,.09),transparent 70%)}
+.pm{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid rgba(242,241,237,.12)}
+.pm b{font-weight:600;font-size:16px}
+.pm .mono{color:#8d8e92;font-size:10.5px}
+.pm--hi b{font-family:var(--disp);font-weight:600;font-size:22px;text-transform:uppercase;letter-spacing:.01em}
+.pay small{position:relative;display:block;margin-top:16px;color:#6f7074;font-size:11px;line-height:1.5}
+
+/* ---------- gallery ---------- */
+.gal{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(80px,8.4vw,128px);grid-auto-flow:dense;gap:12px}
+.gal button{position:relative;overflow:hidden;background:var(--paper3);grid-column:span 3;grid-row:span 2}
+.gal button img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease),filter .6s}
+.gal button:hover img{transform:scale(1.06)}
+.gal button:after{content:attr(data-n);position:absolute;left:12px;top:10px;font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:#fff;opacity:0;transform:translateY(-6px);transition:.4s var(--ease);text-shadow:0 1px 6px rgba(0,0,0,.5);z-index:2}
+.gal button:hover:after{opacity:.9;transform:none}
+.gal .g1{grid-column:span 6;grid-row:span 4}.gal .g4{grid-column:span 6}
+.gal .g5,.gal .g6,.gal .g7{grid-column:span 4;grid-row:span 3}
+.lb{position:fixed;inset:0;z-index:300;background:rgba(12,13,15,.94);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:.4s}
+.lb.on{opacity:1;visibility:visible}
+.lb img{max-width:92vw;max-height:84vh;object-fit:contain}
+.lb__x,.lb__p,.lb__n{position:absolute;width:52px;height:52px;display:grid;place-items:center;color:#fff;background:rgba(255,255,255,.08);clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px))}
+.lb__x{top:20px;right:20px}.lb__p{left:20px;top:50%}.lb__n{right:20px;top:50%}
+.lb svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:1.6}
+.lb__c{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#9c9da1}
+
+/* ---------- reviews ---------- */
+.rev__top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:40px;flex-wrap:wrap}
+.rev__score{display:flex;align-items:center;gap:22px}
+.rev__score .big{font-family:var(--disp);font-weight:600;font-size:clamp(70px,8vw,120px);line-height:.8}
+.rev__score .rate__s svg{width:17px;height:17px}
+.rev__score p{font-size:14px;color:#4a4b4f;line-height:1.5}
+.rev__nav{display:flex;gap:8px}
+.sq{position:relative;width:56px;height:56px;display:grid;place-items:center;clip-path:polygon(0 0,calc(100% - 11px) 0,100% 11px,100% 100%,0 100%);transition:background .3s,color .3s}
+.sq:before{content:"";position:absolute;inset:0;background:var(--ink);clip-path:polygon(evenodd,0 0,calc(100% - 11px) 0,100% 11px,100% 100%,0 100%,0 0,1.5px 1.5px,1.5px calc(100% - 1.5px),calc(100% - 1.5px) calc(100% - 1.5px),calc(100% - 1.5px) 11.6px,calc(100% - 11.6px) 1.5px,1.5px 1.5px)}
+.sq svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.6}
+.sq:hover{background:var(--ink);color:var(--paper)}
+.rtrack{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 var(--pad);margin:0 calc(var(--pad)*-1);cursor:grab;scroll-padding:0 var(--pad)}
+.rtrack::-webkit-scrollbar{display:none}
+.rtrack.drag{cursor:grabbing;scroll-snap-type:none}
+.rc{flex:0 0 clamp(290px,31vw,420px);scroll-snap-align:start;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);padding:30px;display:flex;flex-direction:column;gap:22px;user-select:none;transition:box-shadow .4s}
+.rc:hover{box-shadow:inset 0 0 0 1px var(--ink)}
+.rc__h{display:flex;justify-content:space-between;align-items:center}
+.rc .rate__s{margin:0}
+.rc .mono{font-size:10.5px;color:var(--mute)}
+.rc p{font-size:15.5px;line-height:1.6;color:#2f3034;flex:1}
+.rc__a{display:flex;align-items:center;gap:12px;padding-top:18px;border-top:1px solid var(--line)}
+.rc__a i{width:40px;height:40px;display:grid;place-items:center;background:var(--paper2);font-style:normal;font-family:var(--disp);font-weight:600;font-size:15px;clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,8px 100%,0 calc(100% - 8px))}
+.rc__a b{font-weight:700;font-size:14.5px;display:block;line-height:1.3}
+.rc__a span{font-size:12.5px;color:var(--mute)}
+.rev__more{margin-top:34px;display:flex;justify-content:center}
+
+/* ---------- contacts ---------- */
+.ct{display:grid;grid-template-columns:.9fr 1.1fr;gap:16px}
+.ct__card{background:var(--card);box-shadow:inset 0 0 0 1px var(--line);padding:clamp(28px,3.5vw,48px);display:flex;flex-direction:column;gap:26px}
+.ct__row{display:grid;grid-template-columns:120px 1fr;gap:16px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.ct__row .mono{color:var(--mute);font-size:11px;padding-top:4px}
+.ct__row b{font-family:var(--disp);font-weight:600;font-size:22px;line-height:1.15;display:block;text-transform:uppercase}
+.ct__row span{font-size:14px;color:#55565a;display:block;margin-top:4px}
+.ct__row a.tel{display:block;font-family:var(--disp);font-weight:600;font-size:22px;line-height:1.35}
+.ct__row a.tel:hover{text-decoration:underline;text-underline-offset:4px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:12px}
+.days span{margin:0;text-align:center;font-family:var(--mono);font-size:10.5px;padding:7px 0;background:var(--paper2);color:var(--graphite);letter-spacing:.06em}
+.days span.today{background:var(--ink);color:var(--paper)}
+.ct__btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.map{position:relative;min-height:520px;overflow:hidden;clip-path:polygon(0 0,calc(100% - 40px) 0,100% 40px,100% 100%,0 100%);background:var(--paper3)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) contrast(1.05) brightness(1.02)}
+.map__pin{position:absolute;left:20px;bottom:20px;background:var(--ink);color:var(--paper);padding:16px 20px;display:flex;gap:14px;align-items:center;z-index:2;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%)}
+.map__pin svg{width:22px;height:22px}
+.map__pin b{display:block;font-size:14.5px}
+.map__pin span{font-family:var(--mono);font-size:10px;letter-spacing:.08em;opacity:.65}
+
+/* ---------- final ---------- */
+.fin{position:relative;color:#f2f1ed;overflow:hidden;isolation:isolate;padding:clamp(110px,14vw,190px) 0}
+.fin__bg{position:absolute;inset:-10% 0;z-index:-2}
+.fin__bg img{width:100%;height:100%;object-fit:cover}
+.fin:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,11,13,.92) 0%,rgba(10,11,13,.7) 55%,rgba(10,11,13,.35) 100%)}
+.fin .mono{color:#a5a6aa;display:block;margin-bottom:26px}
+.fin h2{font-family:var(--disp);font-weight:600;text-transform:uppercase;font-size:clamp(34px,5.6vw,90px);line-height:.94;max-width:1060px;margin-bottom:28px}
+.fin h2 span{color:#8c8d91}
+.fin p{max-width:520px;color:#c4c5c8;font-size:17px;margin-bottom:38px}
+.fin__btns{display:flex;flex-wrap:wrap;gap:12px}
+
+/* ---------- footer ---------- */
+.ft{padding:70px 0 40px;background:var(--paper)}
+.ft__g{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;padding-bottom:50px;border-bottom:1px solid var(--line)}
+.ft__name{font-family:var(--disp);font-weight:600;font-size:28px;text-transform:uppercase;line-height:1;margin-bottom:14px}
+.ft p,.ft li{font-size:14px;color:#55565a;line-height:1.7}
+.ft h5{font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:14px}
+.ft ul{list-style:none}
+.ft a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.ft__b{display:flex;justify-content:space-between;gap:20px;padding-top:26px;color:var(--mute);flex-wrap:wrap}
+
+/* ---------- mobile bar ---------- */
+.mbar{display:none}
+
+
+/* =========== COLOUR PASS: sign yellow + IG red =========== */
+.plate--sun{background:var(--sun);color:var(--ink)}
+.plate--sun:after{background:var(--ink)}
+.plate--sun:hover{color:var(--sun)}
+.prog{position:fixed;top:0;left:0;right:0;height:3px;background:var(--sun);transform-origin:0 0;transform:scaleX(0);z-index:120}
+.hl{position:relative;display:inline-block;z-index:0;padding:0 .08em}
+.hl:before{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.52em;background:var(--sun);z-index:-1;transform:scaleX(0) skewX(-12deg);transform-origin:left;transition:transform 1s var(--ease) .75s}
+.h1.is-in .hl:before{transform:scaleX(1) skewX(-12deg)}
+.hero{overflow:hidden}
+.hero:before{content:"";position:absolute;right:-6vw;top:96px;width:38vw;height:38vw;max-width:560px;max-height:560px;background:radial-gradient(circle,rgba(255,214,10,.28),rgba(255,214,10,0) 68%);pointer-events:none;z-index:-1}
+.stage{perspective:1400px}
+.stage:before{content:"";position:absolute;inset:22px -14px -14px 22px;background:var(--sun);clip-path:polygon(0 0,calc(100% - 44px) 0,100% 44px,100% 100%,44px 100%,0 calc(100% - 44px));z-index:-1}
+.stage__frame{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .6s var(--ease)}
+.facts>div:first-child{background:var(--sun);color:var(--ink)}
+.facts>div:first-child .mono{opacity:.7}
+.stk{position:absolute;right:clamp(16px,3vw,44px);top:-62px;width:132px;height:132px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;z-index:5;box-shadow:0 18px 40px -14px rgba(255,59,59,.65)}
+.stk svg{position:absolute;inset:0;animation:spin 16s linear infinite}
+.stk text{font-family:var(--mono);font-size:14.5px;letter-spacing:.2em;fill:#fff;text-transform:uppercase}
+.stk b{width:38px;height:38px;display:block}.stk b svg{position:static;width:100%;height:100%;animation:bob 1.8s ease-in-out infinite}.stk:hover{background:var(--ink)}@keyframes bob{50%{transform:translateY(5px)}}
+.tapes{position:relative;margin-top:96px;height:230px}
+.tape{position:absolute;left:-3%;right:-3%;padding:16px 0}
+.tape--sun{background:var(--sun);top:24px;transform:rotate(-2.2deg);z-index:2;box-shadow:0 14px 30px -18px rgba(0,0,0,.4)}
+.tape--ink{background:var(--ink);top:96px;transform:rotate(1.8deg)}
+.tape .mq{mask-image:none;-webkit-mask-image:none}
+.tape .mq__t span{color:var(--ink);font-weight:600;padding:0 26px;gap:52px}
+.tape .mq__t span:after{background:var(--ink);opacity:.85}
+.tape--ink .mq__t span{color:var(--paper);font-size:clamp(18px,1.8vw,24px)}
+.tape--ink .mq__t span:after{background:var(--red);opacity:1;border-radius:50%;transform:none;width:8px;height:8px}
+.mq__t--rev{animation-direction:reverse;animation-duration:50s}
+.tapes__note{position:absolute;left:var(--pad);bottom:0;color:var(--steel);font-size:10.5px}
+.about__card{background:var(--sun);box-shadow:none;clip-path:polygon(0 0,calc(100% - 26px) 0,100% 26px,100% 100%,0 100%)}
+.about__card p,.about__card .note{color:#2a2610}
+.about__card .note{border-top-color:rgba(19,20,23,.2)}
+.stats .n{position:relative}
+.stats>div:before{content:"";display:block;width:26px;height:4px;background:var(--sun);margin-bottom:20px}
+.stats>div:nth-child(2):before{background:var(--red)}
+.shead .mono b{background:var(--sun);color:var(--ink);padding:2px 6px}
+.svc--dark{background:var(--night);color:var(--paper)}
+.svc--dark .h2 em{color:#77787d}
+.svc--dark .shead p{color:#a9aaae}
+.svc--dark .shead .mono{color:#8a8b8f}
+.svc--dark .sc{background:#1b1c20}
+.svc--dark .sc:before{content:"";position:absolute;left:0;bottom:0;height:4px;width:100%;background:var(--sun);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease);z-index:2}
+.svc--dark .sc:hover:before{transform:scaleX(1)}
+.svc--dark .sc__top .mono{background:var(--sun);color:var(--ink);padding:5px 9px;opacity:1}
+.svc--dark .sc__px{background:var(--red);color:#fff}
+.svc--dark .spec{background:#18191d;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.svc--dark .spec__h{border-color:rgba(255,255,255,.08)}
+.svc--dark .spec__h h4{color:var(--sun)}
+.svc--dark .spec__h p,.svc--dark .spec__l span:not(.mono){color:#a2a3a7}
+.svc--dark .spec__l>div{border-color:rgba(255,255,255,.08)!important}
+.svc--dark .spec__l>div:hover{background:#202126}
+.svc--dark .spec__l .mono{color:var(--sun)}
+.wi{border-top-color:var(--line)}
+.wi:before{content:"";position:absolute;top:-2px;height:3px;width:46px;background:var(--sun)}
+.why__col--l .wi:before{right:0}.why__col--r .wi:before{left:0}
+.why__col .wi:nth-child(2):before{background:var(--red)}
+.orb__badge{background:var(--sun);color:var(--ink)}
+.orb__dot{position:absolute;left:9%;top:16%;width:18px;height:18px;border-radius:50%;background:var(--red);box-shadow:0 0 0 8px rgba(255,59,59,.18)}
+.orb__img{box-shadow:0 0 0 10px var(--paper),0 0 0 12px var(--sun),0 40px 80px -30px rgba(0,0,0,.45)}
+.proc{background:var(--sun)}
+.proc .h2 em{color:transparent;-webkit-text-stroke:1.6px var(--ink)}
+.proc .shead p,.proc .st p{color:#2c2810}
+.proc .shead .mono{color:rgba(19,20,23,.65)}
+.proc .shead .mono b{background:var(--ink);color:var(--sun)}
+.proc .steps__bar{background:rgba(19,20,23,.18)}
+.proc .st+.st{border-left-color:rgba(19,20,23,.18)}
+.proc .st:before{background:var(--sun)}
+.proc .st__n{color:var(--ink);-webkit-text-stroke:0}
+.proc .st:nth-child(odd) .st__n{color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+.pay{background:var(--kaspi)}
+.pay__l .mono{color:rgba(255,255,255,.75)}
+.pay p{color:rgba(255,255,255,.88)}
+.pay__u{display:block;color:var(--ink)}
+.pay__r{border-left-color:rgba(255,255,255,.22)}
+.pay__r:before{background:radial-gradient(60% 60% at 80% 20%,rgba(255,255,255,.18),transparent 70%)}
+.pm{border-bottom-color:rgba(255,255,255,.22)}
+.pm .mono{color:rgba(255,255,255,.7)}
+.pm__ok{background:#fff;color:var(--kaspi)!important;padding:4px 8px}
+.pay small{color:rgba(255,255,255,.65)}
+.gal button:after{background:var(--sun);color:var(--ink);padding:3px 6px;text-shadow:none}
+#reviews{background:var(--paper2)}
+.rc{position:relative;overflow:hidden}
+.rc__q{position:absolute;right:20px;bottom:-62px;font-family:var(--disp);font-size:120px;line-height:1;color:var(--sun);pointer-events:none}
+.rc:hover{box-shadow:inset 0 0 0 2px var(--sun)}
+.rc__a i{background:var(--ink);color:var(--sun)}
+.rev__score .big{position:relative;z-index:0}
+.rev__score .big:after{content:"";position:absolute;left:-6px;right:-6px;bottom:4px;height:.32em;background:var(--sun);z-index:-1;transform:skewX(-12deg)}
+.days span.today{background:var(--sun);color:var(--ink)}
+.map__pin{background:var(--sun);color:var(--ink)}
+.ct__row b{position:relative}
+.fin h2 span{color:var(--sun)}
+.fin .mono{color:var(--sun)}
+.ft{border-top:6px solid var(--sun)}
+.ft__name span{color:var(--red)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1180px){
+  .nav{gap:22px}.hdr__tel{display:none}
+  .facts strong{font-size:16px}
+  .why__grid{grid-template-columns:1fr 340px 1fr}
+}
+@media (max-width:980px){
+  .nav,.hdr__act .plate{display:none}
+  .burger{display:block}
+  .hero__grid{grid-template-columns:1fr;gap:28px}
+  .hero__lead{max-width:560px}
+  .facts{grid-template-columns:repeat(2,1fr)}
+  .facts>div:nth-child(3){border-left:0;padding-left:44px}
+  .facts>div:nth-child(n+3){border-top:1px solid rgba(242,241,237,.18)}
+  .facts>div{padding:18px 22px 20px}
+  .coord{display:none}
+  .shead{grid-template-columns:1fr;gap:14px}
+  .shead .mono{padding-bottom:0}
+  .about__trio{grid-template-columns:1fr 1fr}
+  .about__card{grid-column:1/-1;order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stats>div:nth-child(2){border-right:0}
+  .stats>div:nth-child(3){padding-left:0}
+  .stats>div:nth-child(n+3){border-top:1px solid var(--line)}
+  .sc--a,.sc--b{grid-column:span 12;min-height:420px}
+  .sc--c,.sc--d{grid-column:span 6}.sc--e{grid-column:span 12}
+  .spec{grid-template-columns:1fr}
+  .spec__h{border-right:0;border-bottom:1px solid var(--line)}
+  .why__grid{grid-template-columns:1fr 1fr;gap:40px 30px}
+  .orb{grid-column:1/-1;order:-1;max-width:400px;margin:0 auto}
+  .why__col--l .wi{text-align:left}
+  .why__col--l .wi .mono{left:auto;right:0}
+  .steps{grid-template-columns:1fr 1fr;row-gap:20px}
+  .st:nth-child(3){padding-left:0;border-left:0}
+  .pay{grid-template-columns:1fr}
+  .pay__r{border-left:0;border-top:1px solid rgba(242,241,237,.12)}
+  .ct{grid-template-columns:1fr}
+  .map{min-height:420px}
+  .ft__g{grid-template-columns:1fr 1fr}
+  .gal{grid-template-columns:repeat(6,1fr);grid-auto-rows:clamp(90px,15vw,150px)}
+  .gal button,.gal .g5,.gal .g6{grid-column:span 3;grid-row:span 2}.gal .g1{grid-column:span 6;grid-row:span 3}.gal .g4,.gal .g7{grid-column:span 6;grid-row:span 2}
+}
+@media (max-width:640px){
+  body{font-size:15px}
+  .hdr__in{height:70px}
+  .brand svg{width:46px}
+  .brand__w{font-size:9.5px;letter-spacing:.36em}.brand__w b{font-size:11.5px;letter-spacing:.38em}
+  .hero{padding-top:104px}
+  .eyebrow{margin-bottom:20px;font-size:10.5px}
+  .eyebrow i{width:26px}
+  .h1{font-size:clamp(44px,13.4vw,64px)}
+  .h1 .ind{display:none}
+  .hero__lead{font-size:16px}
+  .hero__cta .plate{flex:1 1 100%;justify-content:center}
+  .stage{margin-top:36px}
+  .stage__frame img{object-position:30% 75%}
+  .stage__frame{height:auto;aspect-ratio:4/5;clip-path:polygon(0 0,calc(100% - 26px) 0,100% 26px,100% 100%,26px 100%,0 calc(100% - 26px))}
+  .facts>div,.facts>div:first-child,.facts>div:nth-child(3){padding:14px 16px 16px}
+  .facts strong{font-size:14.5px}
+  .tick{display:none}
+  .brands{grid-template-columns:1fr;margin-top:48px}
+  .brands__lbl{border-right:0;border-bottom:1px solid var(--line);max-width:none;padding:14px var(--pad)}
+  .mq__t span{padding:16px 20px;gap:40px}
+  .about__trio{grid-template-columns:1fr 1fr;gap:10px}
+  .stats>div,.stats>div+div{padding:22px 12px 4px 0}
+  .stats>div:nth-child(2n){padding-left:16px}
+  .sc--c,.sc--d{grid-column:span 12}
+  .sc{min-height:300px}.sc--a,.sc--b{min-height:380px}
+  .sc__b{padding:22px}.sc__top{left:22px}
+  .spec__l{grid-template-columns:1fr}
+  .spec__l>div{border-right:0!important;padding:18px 20px}
+  .spec__l>div:nth-last-child(2){border-bottom:1px solid var(--line)}
+  .why__grid{grid-template-columns:1fr}
+  .orb{max-width:300px}
+  .steps{grid-template-columns:1fr}
+  .steps__bar{display:none}
+  .st,.st+.st{padding:26px 0 26px 30px;border-left:1px solid var(--line)}
+  .st:before,.st+.st:before{top:32px;left:-6px}
+  .st__n{font-size:58px;margin-bottom:12px}
+  .pay{clip-path:polygon(0 0,calc(100% - 28px) 0,100% 28px,100% 100%,28px 100%,0 calc(100% - 28px))}
+  .pay .plate{width:100%;justify-content:center}
+  .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px;gap:8px}
+  .gal button,.gal .g5,.gal .g6{grid-column:span 1;grid-row:span 1}.gal .g1,.gal .g4,.gal .g7{grid-column:span 2;grid-row:span 2}
+  .rev__score .big{font-size:76px}
+  .rev__nav{display:none}
+  .rc{flex-basis:84vw;padding:24px}
+  .ct__row{grid-template-columns:1fr;gap:6px}
+  .ct__btns .plate{flex:1 1 100%;justify-content:center}
+  .map{min-height:360px;clip-path:polygon(0 0,calc(100% - 24px) 0,100% 24px,100% 100%,0 100%)}
+  .fin__btns .plate{flex:1 1 100%;justify-content:center}
+  .fin:after{background:linear-gradient(180deg,rgba(10,11,13,.82),rgba(10,11,13,.9))}
+  .about__trio .ph .cap span+span{display:none}
+  .steps{row-gap:0}
+  .ft__g{grid-template-columns:1fr}
+  .ft{padding-bottom:110px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:95;transform:translateY(140%);transition:transform .5s var(--ease)}
+  .mbar.on{transform:none}
+  .mbar .plate{--h:52px;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+  .mbar .plate--line{background:var(--paper)}
+}
+
+@media (max-width:980px){.stk{width:108px;height:108px;top:-50px}.stk b{width:32px;height:32px}.stk text{font-size:12.5px}.tapes{margin-top:80px;height:210px}}
+@media (max-width:640px){
+  .stk{width:92px;height:92px;top:-40px;right:12px}.stk b{width:26px;height:26px}.stk text{font-size:12px;letter-spacing:.1em}
+  .stage:before{inset:12px -8px -8px 12px;clip-path:polygon(0 0,calc(100% - 26px) 0,100% 26px,100% 100%,26px 100%,0 calc(100% - 26px))}
+  .tapes{margin-top:60px;height:170px}.tape{padding:12px 0}.tape--sun{top:16px}.tape--ink{top:76px}
+  .tape .mq__t span{padding:0 18px;gap:36px;font-size:20px}.tape--ink .mq__t span{font-size:16px}
+  .tapes__note{bottom:0;right:var(--pad)}
+  .rc__q{font-size:90px}
+  .mbar .plate--line{background:var(--ink);color:var(--paper)}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .rv,.h1 .ln>span{opacity:1!important;transform:none!important}.clip:before{display:none}
+  .stage__curtain{display:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24s8.24 3.7 8.24 8.24-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.17-.48-.29Z"/></symbol></svg>
+
+<!-- ========== HEADER ========== -->
+<div class="prog" id="prog"></div>
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <a href="#top" class="brand" aria-label="Karaganda Motors — на главную">
+      <svg viewBox="0 0 650 324" aria-hidden="true"><defs><linearGradient id="la" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232427"/><stop offset=".6" stop-color="#3b3c40"/><stop offset="1" stop-color="#76777b"/></linearGradient><linearGradient id="lb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5f6064"/><stop offset=".5" stop-color="#3a3b3f"/><stop offset="1" stop-color="#6a6b6f"/></linearGradient><linearGradient id="lc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a7b7f"/><stop offset=".55" stop-color="#3e3f43"/><stop offset="1" stop-color="#151618"/></linearGradient><linearGradient id="ld" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18191b"/><stop offset=".55" stop-color="#2b2c2f"/><stop offset="1" stop-color="#76777b"/></linearGradient></defs><path d="M298,6 C250,90 150,150 30,156" fill="none" stroke="url(#la)" stroke-width="36"/><path d="M30,166 C150,170 242,232 272,318" fill="none" stroke="#6c6d71" stroke-width="36"/><rect width="35" height="324" fill="url(#lb)"/><path d="M326,0 C326,150 420,240 478,294 C536,240 630,150 630,0" fill="none" stroke="url(#ld)" stroke-width="36" stroke-miterlimit="10"/><rect x="307" width="35" height="324" fill="#2a2b2e"/><rect x="614" width="35" height="324" fill="url(#lc)"/></svg>
+      <span class="brand__w">Karaganda<b>Motors</b></span>
+    </a>
+    <nav class="nav" aria-label="Основное меню">
+      <a href="#about">О сервисе<sup>01</sup></a>
+      <a href="#services">Услуги<sup>02</sup></a>
+      <a href="#why">Почему мы<sup>03</sup></a>
+      <a href="#gallery">Фото<sup>04</sup></a>
+      <a href="#reviews">Отзывы<sup>05</sup></a>
+      <a href="#contacts">Контакты<sup>06</sup></a>
+    </nav>
+    <div class="hdr__act">
+      <div class="hdr__tel"><span>Ежедневно 10–22</span><a href="tel:+77710677990">+7 771 067 79 90</a></div>
+      <a class="plate plate--sun" href="https://wa.me/77710677990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+      <button class="burger" id="burger" aria-label="Меню"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="mmenu" id="mmenu">
+  <nav>
+    <a href="#about"><span>01</span>О сервисе</a>
+    <a href="#services"><span>02</span>Услуги</a>
+    <a href="#why"><span>03</span>Почему мы</a>
+    <a href="#gallery"><span>04</span>Фото</a>
+    <a href="#reviews"><span>05</span>Отзывы</a>
+    <a href="#contacts"><span>06</span>Контакты</a>
+  </nav>
+  <div class="mmenu__b">
+    <a class="plate plate--sun" href="https://wa.me/77710677990" target="_blank" rel="noopener">Написать в WhatsApp</a>
+    <a class="plate plate--line" href="tel:+77710677990">+7 771 067 79 90</a>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="hero">
+  <div class="wrap">
+    <div class="hero__grid">
+      <div>
+        <div class="eyebrow mono rv"><i></i>СТО · Караганда · ул. Терешковой, 1/1</div>
+        <h1 class="h1" id="h1">
+          <span class="ln"><span>Ремонт</span></span>
+          <span class="ln"><span><span class="ind"></span>любой</span></span>
+          <span class="ln"><span class="hl">сложности</span></span>
+        </h1>
+      </div>
+      <div class="hero__side">
+        <p class="hero__lead rv rv-d1">Двигатель и КПП, ходовая, тормоза, шиномонтаж и компьютерная диагностика — в просторном новом ангаре в Новом городе. Принимаем ежедневно до 22:00.</p>
+        <div class="hero__cta rv rv-d2">
+          <a class="plate plate--sun" href="https://wa.me/77710677990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Написать в WhatsApp</a>
+          <a class="plate plate--line" href="tel:+77710677990"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Позвонить</a>
+        </div>
+        <div class="rate rv rv-d3">
+          <div class="rate__n">5,0</div>
+          <div>
+            <div class="rate__s" aria-label="5 из 5"><svg viewBox="0 0 24 24"><path d="m12 2 2.9 6.9 7.1.6-5.4 4.7 1.6 7.1L12 17.6 5.8 21.3l1.6-7.1L2 9.5l7.1-.6Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 2.9 6.9 7.1.6-5.4 4.7 1.6 7.1L12 17.6 5.8 21.3l1.6-7.1L2 9.5l7.1-.6Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 2.9 6.9 7.1.6-5.4 4.7 1.6 7.1L12 17.6 5.8 21.3l1.6-7.1L2 9.5l7.1-.6Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 2.9 6.9 7.1.6-5.4 4.7 1.6 7.1L12 17.6 5.8 21.3l1.6-7.1L2 9.5l7.1-.6Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 2.9 6.9 7.1.6-5.4 4.7 1.6 7.1L12 17.6 5.8 21.3l1.6-7.1L2 9.5l7.1-.6Z"/></svg></div>
+            <div class="rate__t"><b>156 оценок в 2ГИС</b><br>Подтверждённый рейтинг</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="stage">
+      <span class="tick tick--tl"></span><span class="tick tick--br"></span>
+      <div class="stage__frame">
+        <img src="img/hero.jpg" alt="Рабочий зал Karaganda Motors: автомобили на подъёмниках" data-par="0.12">
+        <div class="stage__curtain"></div>
+        <div class="facts">
+          <div><span class="mono">Режим</span><strong>Ежедневно<br>10:00–22:00</strong></div>
+          <div><span class="mono">Адрес</span><strong>ул. Терешковой, 1/1<br>Новый город</strong></div>
+          <div><span class="mono">Оплата</span><strong>Kaspi Red<br>Kaspi рассрочка</strong></div>
+          <div><span class="mono">Не на ходу</span><strong>Эвакуатор<br>до сервиса</strong></div>
+        </div>
+      </div>
+      <span class="coord mono">49.8254° N — 73.1295° E</span>
+      <a class="stk" href="#about" aria-label="Листать вниз"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="stc" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#stc">Смотреть сервис · Смотреть сервис · Смотреть сервис ·</textPath></text></svg><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 4v15M6 13l6 6 6-6"/></svg></b></a>
+    </div>
+  </div>
+
+  <div class="tapes">
+    <div class="tape tape--sun"><div class="mq"><div class="mq__t" id="mq">
+      <span>Toyota</span><span>Lexus</span><span>Land Rover</span><span>Audi</span><span>BMW</span><span>Porsche</span><span>Hyundai</span><span>Kia</span><span>Infiniti</span><span>Volkswagen</span><span>Mitsubishi</span><span>Mazda</span><span>Chevrolet</span><span>Lada</span>
+    </div></div></div>
+    <div class="tape tape--ink"><div class="mq"><div class="mq__t mq__t--rev" id="mq2">
+      <span>Двигатель</span><span>КПП</span><span>Ходовая</span><span>Тормоза</span><span>Шиномонтаж</span><span>Диагностика</span><span>Сварка</span><span>Замена масла</span><span>Эвакуатор</span>
+    </div></div></div>
+    <p class="tapes__note mono">Марки, которые уже были у нас на подъёмниках — по фото и отзывам</p>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="shead">
+      <div class="mono rv"><b>[01]</b> О сервисе</div>
+      <h2 class="h2 rv rv-d1">Свой ангар,<br><em>свои мастера</em></h2>
+      <p class="rv rv-d2">Автосервис на Терешковой, 1/1 — в 80 метрах от остановки «Меридиан».</p>
+    </div>
+    <div class="about__trio">
+      <figure class="ph clip"><img src="img/facade.jpg" alt="Здание Karaganda Motors на улице Терешковой" loading="lazy"><figcaption class="cap mono"><span>Фасад</span><span>Терешковой 1/1</span></figcaption></figure>
+      <div class="about__card rv">
+        <h3>Один сервис для всей машины</h3>
+        <div>
+          <p>Karaganda Motors — легковой автосервис в Новом городе. Здесь ремонтируют бензиновые и дизельные двигатели, меняют ДВС и КПП, занимаются ходовой, тормозами, сваркой, шиномонтажом и заменой масла.</p>
+          <p>Для клиентов — тёплый светлый зал, Wi‑Fi и помощь с подбором запчастей.</p>
+        </div>
+        <div class="note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 13h2l2-5h10l2 5h2v5h-2M3 13v5h2M7 18h10"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span>Также занимаемся выкупом авто из Южной Кореи и ОАЭ — подробности в <a href="https://instagram.com/karaganda_motors" target="_blank" rel="noopener" style="border-bottom:1px solid">Instagram</a>.</span></div>
+      </div>
+      <figure class="ph clip"><img src="img/bays-wide.jpg" alt="Зал с подъёмниками и автомобилями клиентов" loading="lazy"><figcaption class="cap mono"><span>Рабочий зал</span><span>Подъёмники</span></figcaption></figure>
+    </div>
+    <div class="stats">
+      <div class="rv"><div class="n"><span data-count="5.0" data-dec="1">0</span></div><div class="l">рейтинг в 2ГИС,<br>подтверждённый</div></div>
+      <div class="rv rv-d1"><div class="n"><span data-count="156">0</span></div><div class="l">оценок клиентов<br>в 2ГИС</div></div>
+      <div class="rv rv-d2"><div class="n">10<small>—</small>22</div><div class="l">ежедневно,<br>без выходных</div></div>
+      <div class="rv rv-d3"><div class="n"><span data-count="13.1" data-dec="1">0</span><small>K</small></div><div class="l">подписчиков<br>в Instagram</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SERVICES ========== -->
+<section class="sec svc svc--dark" id="services">
+  <div class="wrap">
+    <div class="shead">
+      <div class="mono rv"><b>[02]</b> Услуги</div>
+      <h2 class="h2 rv rv-d1">Всё под<br><em>одной крышей</em></h2>
+      <p class="rv rv-d2">От переобувки до замены двигателя. Цены уточняйте у мастера в WhatsApp — ответим по вашей машине.</p>
+    </div>
+    <div class="svc__grid">
+      <article class="sc sc--a rv"><img src="img/engine-out.jpg" alt="Снятый двигатель на поддоне" loading="lazy" style="object-position:50% 88%">
+        <div class="sc__top"><span class="mono">Тип 01</span></div>
+        <div class="sc__b"><h3>Двигатель</h3><ul><li>Бензиновые и дизельные ДВС</li><li>Замена двигателя</li><li>Ремень и цепь ГРМ</li><li>Помпа</li></ul></div></article>
+      <article class="sc sc--b rv rv-d1"><img src="img/gearbox.jpg" alt="Разобранная коробка передач" loading="lazy">
+        <div class="sc__top"><span class="mono">Тип 02</span></div>
+        <div class="sc__b"><h3>КПП</h3><ul><li>Замена КПП</li><li>Сальники АКПП</li></ul></div></article>
+      <article class="sc sc--c rv"><img src="img/lift-suv.jpg" alt="Внедорожник на подъёмнике, ремонт ходовой" loading="lazy">
+        <div class="sc__top"><span class="mono">Тип 03</span></div>
+        <div class="sc__b"><h3>Ходовая</h3><ul><li>Ремонт ходовой части</li><li>Подшипники ступицы</li><li>Рычаги</li></ul></div></article>
+      <article class="sc sc--d rv rv-d1"><img src="img/brakes.jpg" alt="Тормозной диск и ступица" loading="lazy">
+        <div class="sc__top"><span class="mono">Тип 04</span><span class="sc__px">Колодки 5–10 тыс ₸</span></div>
+        <div class="sc__b"><h3>Тормоза</h3><ul><li>Замена колодок</li><li>Проточка дисков</li></ul></div></article>
+      <article class="sc sc--e rv rv-d2"><img src="img/tire.jpg" alt="Диск на шиномонтажном станке" loading="lazy">
+        <div class="sc__top"><span class="mono">Тип 05</span></div>
+        <div class="sc__b"><h3>Шиномонтаж</h3><ul><li>Переобувка</li><li>Ремонт порезов</li><li>Мотошиномонтаж</li></ul></div></article>
+    </div>
+    <div class="spec rv">
+      <div class="spec__h"><h4>И ещё<br>в сервисе</h4><p>Список по данным 2ГИС и нашего Instagram. Нет нужной услуги — спросите в WhatsApp.</p></div>
+      <div class="spec__l">
+        <div><span class="mono">06</span><b>Компьютерная диагностика</b><span>Находим причину неисправности</span></div>
+        <div><span class="mono">07</span><b>Замена масла</b><span>Масло и обслуживание</span></div>
+        <div><span class="mono">08</span><b>Сварочные работы</b><span>Сварка в сервисе</span></div>
+        <div><span class="mono">09</span><b>Промывка радиатора печки</b><span>Если печка плохо греет зимой</span></div>
+        <div><span class="mono">10</span><b>Эвакуатор</b><span>Доставим машину в сервис, если она не на ходу</span></div>
+        <div><span class="mono">11</span><b>Запчасти</b><span>Поможем подобрать и заказать</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== WHY ========== -->
+<section class="sec" id="why">
+  <div class="wrap">
+    <div class="shead">
+      <div class="mono rv"><b>[03]</b> Почему мы</div>
+      <h2 class="h2 rv rv-d1">Говорят<br><em>клиенты</em></h2>
+      <p class="rv rv-d2">Шесть причин — каждая взята из реального отзыва в 2ГИС.</p>
+    </div>
+    <div class="why__grid">
+      <div class="why__col why__col--l">
+        <div class="wi rv"><span class="mono">01</span><h3>Честная цена</h3><q>Цены называет честно, сам, без накруток — если можно сэкономить, подскажет.</q><cite>Макс · июль 2026</cite></div>
+        <div class="wi rv rv-d1"><span class="mono">02</span><h3>Без лишних услуг</h3><q>Цены приемлемые. Лишнее не пихают просто так.</q><cite>Даник Сулейменов · ноябрь 2026</cite></div>
+        <div class="wi rv rv-d2"><span class="mono">03</span><h3>Принимают поздно</h3><q>Мастера молодцы, в пол 11 ночи поменяли помпу на двигателе, оперативно и качественно.</q><cite>Айдархан · июль 2025</cite></div>
+      </div>
+      <div class="orb rv">
+        <svg class="orb__ring" viewBox="0 0 400 400" aria-hidden="true"><defs><path id="circ" d="M200,200 m-186,0 a186,186 0 1,1 372,0 a186,186 0 1,1 -372,0"/></defs><text><textPath href="#circ">Karaganda Motors · ул. Терешковой 1/1 · ежедневно 10:00–22:00 · Караганда ·</textPath></text></svg>
+        <div class="orb__line"></div>
+        <div class="orb__img"><img src="img/night-gate.jpg" alt="Въезд в сервис вечером" loading="lazy" data-par="0.06"></div>
+        <div class="orb__badge"><b>5,0</b><span>2ГИС</span></div><div class="orb__dot"></div>
+      </div>
+      <div class="why__col why__col--r">
+        <div class="wi rv"><span class="mono">04</span><h3>Выручают в дороге</h3><q>Попали к ребятам в сервис после внезапной поломки на трассе, очень помогли с ремонтом и покупкой запчастей.</q><cite>Эдуард Сафонов · июль 2026</cite></div>
+        <div class="wi rv rv-d1"><span class="mono">05</span><h3>Всё объясняют</h3><q>Мастера вежливые, всё объяснили, показали старые запчасти.</q><cite>Диас К · апрель 2025</cite></div>
+        <div class="wi rv rv-d2"><span class="mono">06</span><h3>Бережно к машине</h3><q>Даже обмотали лапы на станке, чтобы не поцарапать диски.</q><cite>Виктор Шимпф · июль 2025</cite></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PROCESS ========== -->
+<section class="sec proc" id="process">
+  <div class="wrap">
+    <div class="shead">
+      <div class="mono rv"><b>[04]</b> Как проходит визит</div>
+      <h2 class="h2 rv rv-d1">Четыре шага<br><em>до готовой машины</em></h2>
+      <p class="rv rv-d2">Без очередей и долгих согласований — пишите, приезжайте.</p>
+    </div>
+    <div class="steps" id="steps">
+      <div class="steps__bar"><i id="stepsBar"></i></div>
+      <div class="st rv"><div class="st__n">01</div><h3>Связь</h3><p>Напишите в <a href="https://wa.me/77710677990" target="_blank" rel="noopener">WhatsApp</a> или позвоните — расскажите, что происходит с машиной.</p></div>
+      <div class="st rv rv-d1"><div class="st__n">02</div><h3>Приезд</h3><p>Терешковой, 1/1, ежедневно с 10:00 до 22:00. Машина не на ходу — доставим эвакуатором.</p></div>
+      <div class="st rv rv-d2"><div class="st__n">03</div><h3>Диагностика</h3><p>Мастер находит причину неисправности и называет стоимость работ.</p></div>
+      <div class="st rv rv-d3"><div class="st__n">04</div><h3>Ремонт и оплата</h3><p>Делаем ремонт и отдаём машину. Оплата наличными, переводом, по QR или через Kaspi.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== KASPI ========== -->
+<section class="sec" id="pay" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="pay rv">
+      <div class="pay__l">
+        <span class="mono">[05] Оплата</span>
+        <h2><span>Kaspi Red</span><span class="pay__u">и рассрочка</span></h2>
+        <p>Ремонт можно оплатить через Kaspi Red или оформить Kaspi рассрочку — уточните детали у мастера.</p>
+        <a class="plate plate--light" href="https://wa.me/77710677990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Узнать про рассрочку</a>
+      </div>
+      <div class="pay__r">
+        <div class="pm pm--hi"><b>Kaspi Red</b><span class="mono pm__ok">Доступно</span></div>
+        <div class="pm pm--hi"><b>Kaspi рассрочка</b><span class="mono pm__ok">Доступно</span></div>
+        <div class="pm"><b>Наличный расчёт</b><span class="mono">01</span></div>
+        <div class="pm"><b>Перевод с карты</b><span class="mono">02</span></div>
+        <div class="pm"><b>Оплата по QR‑коду</b><span class="mono">03</span></div>
+        <div class="pm"><b>Оплата через банк</b><span class="mono">04</span></div>
+        <small>*АО Kaspi Bank. Лицензия № 1.2.245/61, выданная Агентством Республики Казахстан по регулированию и развитию финансового рынка.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== GALLERY ========== -->
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <div class="shead">
+      <div class="mono rv"><b>[06]</b> Фото</div>
+      <h2 class="h2 rv rv-d1">Как у нас<br><em>на самом деле</em></h2>
+      <p class="rv rv-d2">Реальные фото сервиса и работ — без стоков.</p>
+    </div>
+    <div class="gal" id="gal">
+      <button class="g1 clip" data-n="01"><img src="img/engine-bay.jpg" alt="Работа в моторном отсеке на подъёмнике" loading="lazy"></button>
+      <button class="g2 clip" data-n="02"><img src="img/bays-audi.jpg" alt="Зал с подъёмниками" loading="lazy"></button>
+      <button class="g3 clip" data-n="03"><img src="img/mechanic.jpg" alt="Мастер за работой под автомобилем" loading="lazy"></button>
+      <button class="g4 clip" data-n="04"><img src="img/work-hood.jpg" alt="Мастера работают под капотом" loading="lazy"></button>
+      <button class="g5 clip" data-n="05"><img src="img/lift-white.jpg" alt="Автомобиль на подъёмнике" loading="lazy"></button>
+      <button class="g6 clip" data-n="06"><img src="img/hood-cover.jpg" alt="Работа в моторном отсеке" loading="lazy"></button>
+      <button class="g7 clip" data-n="07"><img src="img/tow.jpg" alt="Эвакуатор в сервисе" loading="lazy"></button>
+      <button class="g8 clip" data-n="08"><img src="img/two-lifts.jpg" alt="Два автомобиля на подъёмниках" loading="lazy"></button>
+      <button class="g9 clip" data-n="09"><img src="img/suspension.jpg" alt="Снятые стойки подвески" loading="lazy"></button>
+      <button class="g10 clip" data-n="10"><img src="img/lift-infiniti.jpg" alt="Infiniti на подъёмнике" loading="lazy"></button>
+      <button class="g11 clip" data-n="11"><img src="img/bays-lifts.jpg" alt="Рабочий зал сервиса" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ========== REVIEWS ========== -->
+<section class="sec svc" id="reviews">
+  <div class="wrap">
+    <div class="shead" style="margin-bottom:28px">
+      <div class="mono rv"><b>[07]</b> Отзывы</div>
+      <h2 class="h2 rv rv-d1">Отзывы<br><em>из 2ГИС</em></h2>
+      <div></div>
+    </div>
+    <div class="rev__top rv">
+      <div class="rev__score">
+        <div class="big">5,0</div>
+        <div><div class="rate__s"><svg viewBox="0 0 24 24"><path d="m12 2 2.9 6.9 7.1.6-5.4 4.7 1.6 7.1L12 17.6 5.8 21.3l1.6-7.1L2 9.5l7.1-.6Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 2.9 6.9 7.1.6-5.4 4.7 1.6 7.1L12 17.6 5.8 21.3l1.6-7.1L2 9.5l7.1-.6Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 2.9 6.9 7.1.6-5.4 4.7 1.6 7.1L12 17.6 5.8 21.3l1.6-7.1L2 9.5l7.1-.6Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 2.9 6.9 7.1.6-5.4 4.7 1.6 7.1L12 17.6 5.8 21.3l1.6-7.1L2 9.5l7.1-.6Z"/></svg><svg viewBox="0 0 24 24"><path d="m12 2 2.9 6.9 7.1.6-5.4 4.7 1.6 7.1L12 17.6 5.8 21.3l1.6-7.1L2 9.5l7.1-.6Z"/></svg></div><p><b>156 оценок</b> в 2ГИС<br>Подтверждённый рейтинг</p></div>
+      </div>
+      <div class="rev__nav"><button class="sq" id="rPrev" aria-label="Назад"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button class="sq" id="rNext" aria-label="Вперёд"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+    </div>
+    <div class="rtrack" id="rtrack">
+      <article class="rc"><span class="rc__q" aria-hidden="true">“</span><div class="rc__h"><div class="rate__s">★★★★★</div><span class="mono">25.07.2026</span></div><p>Огромная благодарность мастеру Владимиру! Настоящий профессионал и человек с большой буквы. Разрешил присутствовать при работе, всё объяснял и рассказывал. Цены называет честно, сам, без накруток. Понимает даже по звуку двигателя, что говорит о большом опыте.</p><div class="rc__a"><i>М</i><div><b>Макс</b><span>2ГИС</span></div></div></article>
+      <article class="rc"><span class="rc__q" aria-hidden="true">“</span><div class="rc__h"><div class="rate__s">★★★★★</div><span class="mono">14.08.2026</span></div><p>Заезжал к мотористу на Chevrolet Captiva, изжил себя натяжной механизм обводного ремня. Быстро определили неисправность, дали советы. Замену произвели так же оперативно, даже при учёте тяжелодоступности. Отдельное спасибо мотористу — Володе, знает свою работу.</p><div class="rc__a"><i>Б</i><div><b>Бекболат Темирбулатов</b><span>2ГИС</span></div></div></article>
+      <article class="rc"><span class="rc__q" aria-hidden="true">“</span><div class="rc__h"><div class="rate__s">★★★★★</div><span class="mono">03.11.2026</span></div><p>Обратился по замене сальников в АКПП. Начиная от обращения до завершения работ всё на высшем уровне. Мастера супер знают свою работу, работают чисто, атмосфера в СТО уютная без шума и кипиша. Цены приемлемые. Лишнее не пихают просто так.</p><div class="rc__a"><i>Д</i><div><b>Даник Сулейменов</b><span>2ГИС · 3 посещения</span></div></div></article>
+      <article class="rc"><span class="rc__q" aria-hidden="true">“</span><div class="rc__h"><div class="rate__s">★★★★★</div><span class="mono">13.07.2026</span></div><p>Ребята реальные красавчики. В воскресенье пробил дюралевый поддон. В выходной нашли аргонщика и в тот же день всё сделали. По цене тоже очень приемлемо — видно, что люди работают на совесть и честное имя!</p><div class="rc__a"><i>В</i><div><b>Вячеслав Вейде</b><span>2ГИС</span></div></div></article>
+      <article class="rc"><span class="rc__q" aria-hidden="true">“</span><div class="rc__h"><div class="rate__s">★★★★★</div><span class="mono">15.04.2026</span></div><p>Обслуживание на хорошем уровне: сотрудники вежливые, всё подробно объяснили и ответили на вопросы. Работу выполнили качественно и в оговоренные сроки. Цены адекватные, без лишних навязываний услуг. Рекомендую это СТО.</p><div class="rc__a"><i>М</i><div><b>Маржан Хасенова</b><span>2ГИС</span></div></div></article>
+      <article class="rc"><span class="rc__q" aria-hidden="true">“</span><div class="rc__h"><div class="rate__s">★★★★★</div><span class="mono">06.07.2026</span></div><p>Отличный сервис и сотрудники. Мы, не являясь жителями Караганды, попали к ребятам в сервис после внезапной поломки на трассе, очень помогли с ремонтом и покупкой запчастей для авто, сделали всё быстро и качественно, рекомендую!</p><div class="rc__a"><i>Э</i><div><b>Эдуард Сафонов</b><span>2ГИС</span></div></div></article>
+      <article class="rc"><span class="rc__q" aria-hidden="true">“</span><div class="rc__h"><div class="rate__s">★★★★★</div><span class="mono">23.07.2026</span></div><p>Огромнейшее спасибо за проделанную работу! Очень рекомендую данный сервис. Берутся за редкие машины. Работают на результат. Быстро, но при этом качественно и недорого.</p><div class="rc__a"><i>Я</i><div><b>Яна Гойчева</b><span>2ГИС</span></div></div></article>
+      <article class="rc"><span class="rc__q" aria-hidden="true">“</span><div class="rc__h"><div class="rate__s">★★★★★</div><span class="mono">01.04.2025</span></div><p>Заменял ремень ГРМ на Ладе Калине в этом сервисе. Сделали быстро и качественно, цены адекватные. Мастера вежливые, всё объяснили, показали старые запчасти. После замены машина работает отлично. Рекомендую!</p><div class="rc__a"><i>Д</i><div><b>Диас К</b><span>2ГИС</span></div></div></article>
+    </div>
+    <div class="rev__more rv"><a class="plate plate--line" href="https://2gis.kz/karaganda/firm/70000001099981338/tab/reviews" target="_blank" rel="noopener">Все отзывы в 2ГИС<span class="k">156</span></a></div>
+  </div>
+</section>
+
+<!-- ========== CONTACTS ========== -->
+<section class="sec" id="contacts">
+  <div class="wrap">
+    <div class="shead">
+      <div class="mono rv"><b>[08]</b> Контакты</div>
+      <h2 class="h2 rv rv-d1">Терешковой,<br><em>1/1</em></h2>
+      <p class="rv rv-d2">Новый город, район Казыбек би, Караганда. 1&nbsp;этаж.</p>
+    </div>
+    <div class="ct">
+      <div class="ct__card rv">
+        <div class="ct__row"><span class="mono">Адрес</span><div><b>ул. Терешковой, 1/1</b><span>м‑н Новый город, Караганда · 80 м от остановки «Меридиан»</span></div></div>
+        <div class="ct__row"><span class="mono">Режим</span><div><b>Ежедневно 10:00–22:00</b><div class="days" id="days"><span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span></div></div></div>
+        <div class="ct__row"><span class="mono">Телефоны</span><div><a class="tel" href="tel:+77710677990">+7 771 067 79 90</a><a class="tel" href="tel:+77784211124">+7 778 421 11 24</a></div></div>
+        <div class="ct__row" style="border-bottom:0;padding-bottom:0"><span class="mono">Соцсети</span><div><a class="tel" href="https://instagram.com/karaganda_motors" target="_blank" rel="noopener">@karaganda_motors</a><span>Instagram</span></div></div>
+        <div class="ct__btns">
+          <a class="plate plate--sun" href="https://wa.me/77710677990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+          <a class="plate plate--line" href="https://2gis.kz/karaganda/firm/70000001099981338" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Маршрут в 2ГИС</a>
+        </div>
+      </div>
+      <div class="map rv rv-d1">
+        <iframe title="Karaganda Motors на карте" loading="lazy" src="https://www.google.com/maps?q=49.825371,73.129477&z=16&hl=ru&output=embed" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="map__pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>Karaganda Motors</b><span>49.8254, 73.1295</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FINAL CTA ========== -->
+<section class="fin" id="cta">
+  <div class="fin__bg"><img src="img/night-sign.jpg" alt="" loading="lazy" data-par="0.1"></div>
+  <div class="wrap">
+    <span class="mono rv">Ежедневно до 22:00</span>
+    <h2 class="rv rv-d1">Машина не&nbsp;на&nbsp;ходу?<br><span>Доставим эвакуатором прямо в сервис</span></h2>
+    <p class="rv rv-d2">Напишите в WhatsApp, что случилось, — мастер подскажет, что делать дальше.</p>
+    <div class="fin__btns rv rv-d3">
+      <a class="plate plate--sun" href="https://wa.me/77710677990" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Написать в WhatsApp</a>
+      <a class="plate plate--line" style="color:#f2f1ed" href="tel:+77710677990"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>+7 771 067 79 90</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__g">
+      <div><div class="ft__name">Karaganda Motors</div><p>СТО в Караганде. Ремонт любой сложности,<br>шиномонтаж, Kaspi Red и рассрочка.</p></div>
+      <div><h5>Адрес</h5><p>ул. Терешковой, 1/1<br>м‑н Новый город, Караганда</p></div>
+      <div><h5>Связь</h5><ul><li><a href="tel:+77710677990">+7 771 067 79 90</a></li><li><a href="tel:+77784211124">+7 778 421 11 24</a></li><li><a href="https://wa.me/77710677990" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://instagram.com/karaganda_motors" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+      <div><h5>Режим</h5><p>Ежедневно<br>10:00–22:00</p></div>
+    </div>
+    <div class="ft__b mono"><span>© 2026 Karaganda Motors</span><a href="#top">Наверх ↑</a></div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a class="plate plate--sun" href="https://wa.me/77710677990" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="plate plate--line" href="tel:+77710677990">Позвонить</a>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Просмотр фото">
+  <img id="lbImg" alt="">
+  <button class="lb__x" id="lbX" aria-label="Закрыть"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button class="lb__p" id="lbP" aria-label="Предыдущее"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="lb__n" id="lbN" aria-label="Следующее"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div class="lb__c mono" id="lbC"></div>
+</div>
+
+<script>
+(()=>{
+const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* header + mobile bar */
+const hdr=$('#hdr'), mbar=$('#mbar');
+const prog=$('#prog');const onScroll=()=>{const y=scrollY;prog.style.transform='scaleX('+(y/(document.documentElement.scrollHeight-innerHeight)).toFixed(4)+')'; hdr.classList.toggle('is-solid',y>20); mbar.classList.toggle('on',y>500);};
+addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+/* menu */
+$('#burger').addEventListener('click',()=>document.body.classList.toggle('menu-open'));
+$$('#mmenu a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('menu-open')));
+
+/* hero intro */
+requestAnimationFrame(()=>setTimeout(()=>{$('#h1').classList.add('is-in');$('#stage').classList.add('is-in')},80));
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px',threshold:.08});
+$$('.rv,.clip').forEach(el=>io.observe(el));
+
+/* counters */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
+  const el=e.target,to=parseFloat(el.dataset.count),dec=+(el.dataset.dec||0),t0=performance.now(),d=RM?0:1600;
+  const fmt=v=>v.toFixed(dec).replace('.',',');
+  const tick=t=>{const p=d?Math.min(1,(t-t0)/d):1,k=1-Math.pow(1-p,4);el.textContent=fmt(to*k);if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick);
+}),{threshold:.6});
+$$('[data-count]').forEach(el=>cio.observe(el));
+
+/* parallax + steps progress */
+const par=$$('[data-par]'), bar=$('#stepsBar'), steps=$('#steps');
+let ticking=false;
+const frame=()=>{ticking=false;const vh=innerHeight;
+  if(!RM) par.forEach(img=>{const r=img.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>vh)return;const c=(r.top+r.height/2-vh/2)/vh;img.style.translate='0 '+(c*-100*parseFloat(img.dataset.par)).toFixed(1)+'px'});
+  if(bar){const r=steps.getBoundingClientRect();const p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.3)));bar.style.transform='scaleX('+p.toFixed(3)+')'}
+};
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(frame)}},{passive:true}); frame();
+
+/* hero stage tilt */
+const st=$('#stage');if(!RM&&matchMedia('(pointer:fine)').matches){st.addEventListener('pointermove',e=>{const r=st.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;st.style.setProperty('--rx',(-y*3).toFixed(2)+'deg');st.style.setProperty('--ry',(x*4).toFixed(2)+'deg')});st.addEventListener('pointerleave',()=>{st.style.setProperty('--rx','0deg');st.style.setProperty('--ry','0deg')})}
+/* marquee duplicate */
+['#mq','#mq2'].forEach(s=>{const m=$(s);m.innerHTML+=m.innerHTML});
+
+/* stars in review cards */
+const star='<svg viewBox="0 0 24 24"><path d="m12 2 2.9 6.9 7.1.6-5.4 4.7 1.6 7.1L12 17.6 5.8 21.3l1.6-7.1L2 9.5l7.1-.6Z"/></svg>';
+$$('.rc .rate__s').forEach(s=>{s.innerHTML=star.repeat(5)});
+
+/* reviews slider */
+const tr=$('#rtrack');
+const step=()=>{const c=tr.querySelector('.rc');return c?c.getBoundingClientRect().width+16:400};
+$('#rNext').addEventListener('click',()=>tr.scrollBy({left:step(),behavior:'smooth'}));
+$('#rPrev').addEventListener('click',()=>tr.scrollBy({left:-step(),behavior:'smooth'}));
+let down=false,sx=0,sl=0,moved=false;
+tr.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;moved=false;sx=e.clientX;sl=tr.scrollLeft;tr.classList.add('drag')});
+addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;if(Math.abs(dx)>3)moved=true;tr.scrollLeft=sl-dx});
+addEventListener('pointerup',()=>{if(!down)return;down=false;tr.classList.remove('drag')});
+
+/* today in hours */
+const d=new Date().getDay(); const idx=(d+6)%7; const days=$$('#days span'); if(days[idx])days[idx].classList.add('today');
+
+/* lightbox */
+const gb=$$('#gal button'), lb=$('#lb'), li=$('#lbImg'), lc=$('#lbC'); let cur=0;
+const show=i=>{cur=(i+gb.length)%gb.length;const im=gb[cur].querySelector('img');li.src=im.src;li.alt=im.alt;lc.textContent=String(cur+1).padStart(2,'0')+' / '+String(gb.length).padStart(2,'0')+' — '+im.alt};
+gb.forEach((b,i)=>b.addEventListener('click',()=>{show(i);lb.classList.add('on');document.body.style.overflow='hidden'}));
+const close=()=>{lb.classList.remove('on');document.body.style.overflow=''};
+$('#lbX').addEventListener('click',close);$('#lbN').addEventListener('click',()=>show(cur+1));$('#lbP').addEventListener('click',()=>show(cur-1));
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+})();
+</script>
+</body>
+</html>
