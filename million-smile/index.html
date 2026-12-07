@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Million Smile — стоматология в Костанае · 24/7</title>
+<meta name="description" content="Million Smile Dental Clinic — стоматология для всей семьи в Костанае. Лечение, имплантация, брекеты. Работаем 24/7 по предварительной записи. ул. Каирбекова, 358а.">
+<meta name="theme-color" content="#FBF8F2">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/cormorant-garamond-cyrillic-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/onest-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero.jpg" as="image">
+<link rel="stylesheet" href="css/leaflet.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-loading">
+
+<!-- intro curtain -->
+<div class="curtain" aria-hidden="true">
+  <div class="curtain__inner">
+    <svg class="curtain__mark" viewBox="0 0 200 200">
+      <circle class="draw" cx="100" cy="100" r="88"/>
+      <path class="draw" d="M72 68 C69 50 84 41 96 47 C102 50 106 50 112 46 C125 40 139 50 134 70 C132 79 127 86 120 90 L104 93 C100 110 96 130 90 147 C88 153 82 153 80 147 C74 125 72 102 72 84Z"/>
+      <path class="draw" d="M38 33 C72 64 116 83 163 94"/>
+    </svg>
+    <div class="curtain__word"><span>Million Smile</span></div>
+  </div>
+</div>
+
+<div class="cursor" aria-hidden="true"><div class="cursor__ring"><span class="cursor__label"></span></div><div class="cursor__dot"></div></div>
+
+<header class="hdr">
+  <a class="hdr__logo" href="#top" aria-label="Million Smile — на главную"><img src="img/logo-header.svg" alt="Million Smile Dental Clinic" width="232" height="42"></a>
+  <nav class="hdr__nav" aria-label="Основное меню">
+    <a href="#services" class="roll"><span data-t="Услуги">Услуги</span></a>
+    <a href="#doctors" class="roll"><span data-t="Врачи">Врачи</span></a>
+    <a href="#clinic" class="roll"><span data-t="Клиника">Клиника</span></a>
+    <a href="#reviews" class="roll"><span data-t="Отзывы">Отзывы</span></a>
+    <a href="#contacts" class="roll"><span data-t="Контакты">Контакты</span></a>
+  </nav>
+  <div class="hdr__right">
+    <a class="hdr__phone" href="tel:+77713373737">+7 771 337 37 37</a>
+    <a class="hdr__book" href="#booking"><i class="spark" aria-hidden="true"></i><span>Записаться</span></a>
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu" aria-hidden="true">
+  <nav class="menu__nav">
+    <a href="#services"><em>01</em>Услуги</a>
+    <a href="#doctors"><em>02</em>Врачи</a>
+    <a href="#clinic"><em>03</em>Клиника</a>
+    <a href="#booking"><em>04</em>Запись</a>
+    <a href="#reviews"><em>05</em>Отзывы</a>
+    <a href="#contacts"><em>06</em>Контакты</a>
+  </nav>
+  <div class="menu__foot">
+    <a href="tel:+77713373737">+7 771 337 37 37</a>
+    <span>Каирбекова, 358а · 24/7</span>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__text">
+    <p class="eyebrow reveal-up"><span>Стоматология</span><span>Костанай</span><span>24/7</span></p>
+    <h1 class="hero__title">
+      <span class="line"><span>Стоматология</span></span>
+      <span class="line"><span><em>для всей</em> семьи</span></span>
+    </h1>
+    <p class="hero__lead reveal-up">Лечение, имплантация и брекеты. Работаем круглосуточно — по&nbsp;предварительной записи.</p>
+    <div class="hero__actions reveal-up">
+      <a class="btn-ink" href="https://wa.me/77713373737?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E." target="_blank" rel="noopener" data-cursor="WhatsApp">
+        <span class="btn-ink__fill"></span>
+        <span class="btn-ink__label">Записаться в WhatsApp</span>
+        <span class="btn-ink__tick" aria-hidden="true">↗</span>
+      </a>
+      <a class="link-line" href="tel:+77713373737">Позвонить</a>
+    </div>
+    <dl class="facts reveal-up">
+      <div><dt>4.9</dt><dd>рейтинг в 2ГИС<br>по 150 оценкам</dd></div>
+      <div><dt>24/7</dt><dd>круглосуточно,<br>без выходных</dd></div>
+      <div><dt>5</dt><dd>врачей<br>в команде</dd></div>
+    </dl>
+  </div>
+  <div class="hero__media">
+    <div class="hero__frame">
+      <img class="hero__img" src="img/hero.jpg" alt="Врач Million Smile в кабинете клиники" width="1300" height="1772">
+    </div>
+    <div class="seal" aria-hidden="true">
+      <svg viewBox="0 0 120 120"><defs><path id="sealpath" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+        <text><textPath href="#sealpath">РАБОТАЕМ 24/7 ✦ КОСТАНАЙ ✦ MILLION SMILE ✦ </textPath></text></svg>
+      <i class="spark spark--lg"></i>
+    </div>
+    <figure class="hero__card">
+      <img src="img/g-smile.jpg" alt="Работа клиники Million Smile" width="1280" height="720" loading="eager">
+      <figcaption>@million_smile_dental_clinic</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>Лечение</span><i class="spark"></i><span>Имплантация</span><i class="spark"></i><span>Брекеты</span><i class="spark"></i><span>Протезирование</span><i class="spark"></i><span>Хирургия</span><i class="spark"></i><span>Пародонтология</span><i class="spark"></i><span>Бесплатная консультация</span><i class="spark"></i>
+    <span>Лечение</span><i class="spark"></i><span>Имплантация</span><i class="spark"></i><span>Брекеты</span><i class="spark"></i><span>Протезирование</span><i class="spark"></i><span>Хирургия</span><i class="spark"></i><span>Пародонтология</span><i class="spark"></i><span>Бесплатная консультация</span><i class="spark"></i>
+  </div>
+</div>
+
+<!-- INTRO -->
+<section class="intro">
+  <p class="label"><span>(01)</span> О клинике</p>
+  <p class="intro__text scrub-words">Million Smile — стоматология для всей семьи на улице Каирбекова, 358а. Лечение, имплантация и брекеты — <em>круглосуточно</em>, семь дней в неделю, по предварительной записи.</p>
+  <div class="intro__meta reveal-up">
+    <div><span>Адрес</span>Каирбекова, 358а<br>ЖК «Марсель»</div>
+    <div><span>Режим</span>Круглосуточно<br>по записи</div>
+    <div><span>Оплата</span>Карта, наличные,<br>банк, QR-код</div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="sec-head">
+    <p class="label"><span>(02)</span> Услуги</p>
+    <h2 class="h2 split-lines">Направления <em>клиники</em></h2>
+  </div>
+  <ol class="svc">
+    <li class="svc__row" data-img="img/g-treat1.jpg"><span class="svc__n">01</span><h3 class="svc__t">Лечение зубов</h3><p class="svc__d">Терапевтическое лечение зубов — для всей семьи.</p><span class="svc__tag">Терапевт</span><img class="svc__thumb" src="img/g-treat1.jpg" alt="" loading="lazy"></li>
+    <li class="svc__row" data-img="img/g-surgery3.jpg"><span class="svc__n">02</span><h3 class="svc__t">Имплантация</h3><p class="svc__d">Восстановление утраченных зубов на&nbsp;имплантах, в&nbsp;том числе по&nbsp;системе All-on-4.</p><span class="svc__tag">Хирург · Ортопед</span><img class="svc__thumb" src="img/g-surgery3.jpg" alt="" loading="lazy"></li>
+    <li class="svc__row" data-img="img/g-patient.jpg"><span class="svc__n">03</span><h3 class="svc__t">Брекеты</h3><p class="svc__d">Самолигирующие и&nbsp;лигатурные брекет-системы.</p><span class="svc__tag">Ортодонт</span><img class="svc__thumb" src="img/g-patient.jpg" alt="" loading="lazy"></li>
+    <li class="svc__row" data-img="img/g-dentures.jpg"><span class="svc__n">04</span><h3 class="svc__t">Протезирование</h3><p class="svc__d">Вакуумные, микро- и&nbsp;съёмные протезы.</p><span class="svc__tag">Ортопед</span><img class="svc__thumb" src="img/g-dentures.jpg" alt="" loading="lazy"></li>
+    <li class="svc__row" data-img="img/g-surgery2.jpg"><span class="svc__n">05</span><h3 class="svc__t">Хирургия</h3><p class="svc__d">Удаление зубов. Приём взрослого и&nbsp;детского стоматолога-хирурга.</p><span class="svc__tag">Хирург</span><img class="svc__thumb" src="img/g-surgery2.jpg" alt="" loading="lazy"></li>
+    <li class="svc__row" data-img="img/g-treat2.jpg"><span class="svc__n">06</span><h3 class="svc__t">Пародонтология</h3><p class="svc__d">Приём взрослого пародонтолога.</p><span class="svc__tag">Пародонтолог</span><img class="svc__thumb" src="img/g-treat2.jpg" alt="" loading="lazy"></li>
+    <li class="svc__row" data-img="img/g-computer.jpg"><span class="svc__n">07</span><h3 class="svc__t">Диагностика</h3><p class="svc__d">Прицельный снимок зуба.</p><span class="svc__tag">Снимок</span><img class="svc__thumb" src="img/g-computer.jpg" alt="" loading="lazy"></li>
+    <li class="svc__row" data-img="img/g-consult.jpg"><span class="svc__n">08</span><h3 class="svc__t">Консультация</h3><p class="svc__d">Бесплатная консультация: врач осмотрит зубы и&nbsp;объяснит, что действительно требует лечения.</p><span class="svc__tag">Бесплатно</span><img class="svc__thumb" src="img/g-consult.jpg" alt="" loading="lazy"></li>
+  </ol>
+  <div class="svc-float" aria-hidden="true"><img src="img/g-treat1.jpg" alt=""></div>
+</section>
+
+<!-- DOCTORS -->
+<section class="doctors" id="doctors">
+  <div class="doctors__head">
+    <p class="label"><span>(03)</span> Врачи</p>
+    <h2 class="doctors__quote split-lines">Забота о вашей улыбке — <em>наша главная ценность</em></h2>
+  </div>
+
+  <div class="doc">
+    <div class="doc__info">
+      <p class="doc__pre">Доктор</p>
+      <h3 class="doc__name"><span class="doc__surname">Миркаримов</span><span class="doc__given">Миржалол Шухратович</span></h3>
+      <p class="doc__role">стоматолог, хирург, терапевт, ортопед</p>
+    </div>
+    <div class="doc__photo">
+      <div class="doc__stack"></div>
+    </div>
+    <div class="doc__side">
+      <p class="doc__exp"><span>Стаж работы</span><b>6 лет</b></p>
+      <p class="doc__note">Данные — из раздела «Специалисты» в Instagram клиники.</p>
+      <div class="doc__nav">
+        <button class="doc__btn" data-dir="-1" aria-label="Предыдущий врач">Назад</button>
+        <span class="doc__count"><b>01</b><i><s></s></i><span>05</span></span>
+        <button class="doc__btn" data-dir="1" aria-label="Следующий врач">Далее</button>
+      </div>
+    </div>
+  </div>
+  <ul class="doc__list" role="tablist"></ul>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="clinic">
+  <div class="gallery__pin">
+    <div class="gallery__head">
+      <p class="label"><span>(04)</span> Клиника</p>
+      <h2 class="h2 split-lines">Внутри <em>Million Smile</em></h2>
+      <p class="gallery__hint">Фото из 2ГИС и Instagram клиники</p>
+    </div>
+    <div class="gallery__track">
+      <figure class="gi gi--t"><img src="img/g-logowall.jpg" alt="Ресепшн с логотипом клиники" loading="lazy"></figure>
+      <figure class="gi gi--m"><img src="img/g-surgery1.jpg" alt="Операция в кабинете клиники" loading="lazy"></figure>
+      <figure class="gi gi--s"><img src="img/g-consult.jpg" alt="Пациентка на приёме" loading="lazy"></figure>
+      <figure class="gi gi--t"><img src="img/g-instruments.jpg" alt="Стерильный набор инструментов" loading="lazy"></figure>
+      <figure class="gi gi--s"><img src="img/g-doctor.jpg" alt="Врач в кабинете" loading="lazy"></figure>
+      <figure class="gi gi--m"><img src="img/g-treat1.jpg" alt="Лечение зубов" loading="lazy"></figure>
+      <figure class="gi gi--t"><img src="img/g-sign.jpg" alt="Вход в клинику Million Smile" loading="lazy"></figure>
+      <figure class="gi gi--s"><img src="img/g-dentures.jpg" alt="Модель протеза" loading="lazy"></figure>
+      <figure class="gi gi--m"><img src="img/g-surgery2.jpg" alt="Хирургический приём" loading="lazy"></figure>
+      <figure class="gi gi--t"><img src="img/g-computer.jpg" alt="Врач у компьютера" loading="lazy"></figure>
+      <figure class="gi gi--s"><img src="img/g-treat2.jpg" alt="Осмотр пациента" loading="lazy"></figure>
+      <figure class="gi gi--m"><img src="img/g-prep.jpg" alt="Подготовка к операции" loading="lazy"></figure>
+      <figure class="gi gi--t"><img src="img/g-patient.jpg" alt="Кабинет клиники" loading="lazy"></figure>
+      <figure class="gi gi--s"><img src="img/g-surgery3.jpg" alt="Работа хирургов" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+  <div class="sec-head">
+    <p class="label"><span>(05)</span> Запись</p>
+    <h2 class="h2 split-lines">Начните с <em>бесплатной</em> консультации</h2>
+  </div>
+  <div class="steps">
+    <article class="step reveal-up">
+      <span class="step__n">I</span>
+      <h3>Напишите или позвоните</h3>
+      <p>WhatsApp и телефон: <a href="tel:+77713373737">+7 771 337 37 37</a>. Клиника работает круглосуточно — по предварительной записи.</p>
+    </article>
+    <article class="step reveal-up">
+      <span class="step__n">II</span>
+      <h3>Консультация</h3>
+      <p>«Врач осмотрит ваши зубы, выслушает жалобы и объяснит, что действительно требует лечения».</p>
+    </article>
+    <article class="step reveal-up">
+      <span class="step__n">III</span>
+      <h3>Понятный план</h3>
+      <p>«После консультации вы будете понимать: какие зубы нужно лечить в первую очередь, какие есть варианты лечения, сколько это будет стоить».</p>
+    </article>
+  </div>
+  <p class="booking__src reveal-up">Цитаты — из Instagram клиники.</p>
+  <div class="booking__cta reveal-up">
+    <a class="btn-ink btn-ink--wide" href="https://wa.me/77713373737?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E." target="_blank" rel="noopener" data-cursor="WhatsApp">
+      <span class="btn-ink__fill"></span>
+      <span class="btn-ink__label">Записаться на консультацию</span>
+      <span class="btn-ink__tick" aria-hidden="true">↗</span>
+    </a>
+    <a class="link-line" href="tel:+77713373737">+7 771 337 37 37</a>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="reviews__head">
+    <p class="label"><span>(06)</span> Отзывы</p>
+    <div class="score">
+      <span class="score__num">4.9</span>
+      <div class="score__meta">
+        <span class="stars" aria-label="5 звёзд">★★★★★</span>
+        <span>150 оценок в 2ГИС</span>
+        <a class="link-line link-line--sm" href="https://2gis.kz/kostanay/firm/70000001115144166/tab/reviews" target="_blank" rel="noopener">Все отзывы в 2ГИС ↗</a>
+      </div>
+    </div>
+  </div>
+  <div class="rv-grid"></div>
+  <p class="rv-hint">Листайте карточки →</p>
+</section>
+
+<!-- CONTACTS -->
+<section class="contacts" id="contacts">
+  <div class="contacts__info">
+    <p class="label"><span>(07)</span> Контакты</p>
+    <h2 class="contacts__addr split-lines">Каирбекова, <em>358а</em></h2>
+    <p class="contacts__sub reveal-up">ЖК «Марсель», Костанай</p>
+    <dl class="cdl reveal-up">
+      <div><dt>Режим</dt><dd>Круглосуточно, 7 дней в неделю<br><small>по предварительной записи</small></dd></div>
+      <div><dt>Телефон и WhatsApp</dt><dd><a href="tel:+77713373737">+7 771 337 37 37</a></dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://instagram.com/million_smile_dental_clinic" target="_blank" rel="noopener">@million_smile_dental_clinic</a></dd></div>
+      <div><dt>Оплата</dt><dd>Картой, наличными, через банк, по QR-коду</dd></div>
+    </dl>
+    <div class="contacts__links reveal-up">
+      <a class="link-line" href="https://2gis.kz/kostanay/firm/70000001115144166" target="_blank" rel="noopener">Маршрут в 2ГИС ↗</a>
+    </div>
+  </div>
+  <div class="contacts__media">
+    <div class="map" id="map" role="region" aria-label="Карта: Million Smile, Каирбекова 358а"></div>
+    <figure class="contacts__photo"><img src="img/exterior.jpg" alt="Здание клиники на Каирбекова, 358а" loading="lazy"></figure>
+  </div>
+</section>
+
+</main>
+
+<footer class="ftr">
+  <div class="ftr__top">
+    <img class="ftr__logo" src="img/logo-full.svg" alt="Million Smile Dental Clinic" width="300" height="291" loading="lazy">
+    <div class="ftr__cols">
+      <div><span>Навигация</span><a href="#services">Услуги</a><a href="#doctors">Врачи</a><a href="#clinic">Клиника</a><a href="#reviews">Отзывы</a></div>
+      <div><span>Связь</span><a href="tel:+77713373737">+7 771 337 37 37</a><a href="https://wa.me/77713373737" target="_blank" rel="noopener">WhatsApp</a><a href="https://instagram.com/million_smile_dental_clinic" target="_blank" rel="noopener">Instagram</a></div>
+      <div><span>Адрес</span><p>ул. Каирбекова, 358а<br>ЖК «Марсель», Костанай<br>Круглосуточно, по записи</p></div>
+    </div>
+  </div>
+  <div class="ftr__bottom">
+    <span>© Million Smile Dental Clinic</span>
+    <a href="#top" class="ftr__up">Наверх ↑</a>
+    <span>Сайт — <a href="https://highszn.com" target="_blank" rel="noopener">HIGH SZN</a></span>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/77713373737?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E." target="_blank" rel="noopener" aria-label="Написать в WhatsApp">
+  <span class="wa__label">Написать в WhatsApp</span>
+  <span class="wa__icon"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.2A12.7 12.7 0 0 0 5.1 22.4L3.3 28.8l6.6-1.7A12.7 12.7 0 1 0 16 3.2Zm0 23.2a10.5 10.5 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.5 10.5 0 1 1 16 26.4Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.7a.6.6 0 0 0 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4Z"/></svg></span>
+</a>
+
+<div class="lb" aria-hidden="true">
+  <button class="lb__close" aria-label="Закрыть">Закрыть</button>
+  <img class="lb__img" alt="">
+  <div class="lb__bar"><button class="lb__prev" aria-label="Предыдущее фото">←</button><span class="lb__count"></span><button class="lb__next" aria-label="Следующее фото">→</button></div>
+</div>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/lenis.min.js"></script>
+<script src="js/leaflet.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
