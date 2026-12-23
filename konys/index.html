@@ -291,6 +291,8 @@ footer a:hover{color:var(--blue)}
 @media(min-width:701px){.hero__cta{display:none}}
 @media(max-width:380px){.plate{padding:0 28px;font-size:15px}.info ul{columns:1}}
 @media(max-height:760px) and (min-width:1001px){h1{font-size:clamp(28px,3vw,44px)}.hero__txt p{margin-top:10px}.hero__txt{bottom:112px}.word svg{max-height:38vh;margin-left:0}.car{bottom:84px}}
+@media(min-width:701px) and (max-width:1000px) and (max-height:900px){.hero__txt{top:auto;bottom:196px;width:41vw}h1{font-size:clamp(24px,3.3vw,32px)}.hero__txt p{font-size:15.5px;margin-top:10px}.car{width:min(54vw,calc((100vh - 72px - 176px - 13vw)*1.6));min-width:46vw;bottom:176px}}
+@media(max-height:560px) and (min-width:701px){.gate{height:auto}.gate__pin{position:relative;height:620px}.gate__in,.inside{display:none}.car{width:52vw}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}.gate{height:auto}.gate__pin{position:relative}.gate__in,.inside{display:none}.js .lift,.js h2.ln{clip-path:none;transform:none}}
 </style>
 </head>
@@ -442,7 +444,7 @@ book.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(book)
 const gate=$('#gate'),cl=(v,a,b)=>Math.min(1,Math.max(0,(v-a)/(b-a))),io=t=>t<.5?2*t*t:1-(2-2*t)**2/2;
 const links=$$('.tabs a'),bar=$('.tabs b'),secs=links.map(a=>$(a.getAttribute('href')));let cur=-2,tick=0;
 function frame(){tick=0;
- if(!calm){const r=gate.getBoundingClientRect(),p=cl(-r.top,0,r.height-innerHeight);
+ if(!calm&&!(innerHeight<=560&&innerWidth>700)){const r=gate.getBoundingClientRect(),p=cl(-r.top,0,r.height-innerHeight);
   if(r.bottom>-50){pin.style.setProperty('--p',p);pin.style.setProperty('--o',io(cl(p,.02,.6)));pin.style.setProperty('--c',cl(p,.2,.66)**2);pin.style.setProperty('--t',1-(1-cl(p,.6,.84))**3)}}
  let k=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4)k=i});
  if(k!==cur){cur=k;links.forEach((a,i)=>a.classList.toggle('on',i===k));move()}}
