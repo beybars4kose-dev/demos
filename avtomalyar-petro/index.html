@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Автомалярка «Центр» в Петропавловске: покраска авто и кузовной ремонт</title>
+<meta name="description" content="Покраска авто в камере, рихтовка, сварка, пайка бамперов и полировка в Петропавловске. Улица Амангельды, 154. Рейтинг 4,8 в 2ГИС. Рассрочка. +7 707 405 21 72">
+<!-- Демо: при запуске на домене клиента убрать строку noindex -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#EDEFF1">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Автомалярка «Центр», Петропавловск">
+<meta property="og:description" content="Покраска в цвет, рихтовка, сварка и полировка. Улица Амангельды, 154.">
+<meta property="og:image" content="https://demos.highszn.com/avtomalyar-petro/assets/img/og.jpg">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoBodyShop","name":"Центр, автомалярный цех","image":"https://demos.highszn.com/avtomalyar-petro/assets/img/og.jpg","telephone":["+77074052172","+77474260877"],"address":{"@type":"PostalAddress","streetAddress":"улица Амангельды, 154","addressLocality":"Петропавловск","postalCode":"150000","addressCountry":"KZ"},"geo":{"@type":"GeoCoordinates","latitude":54.86895,"longitude":69.132463},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"},"sameAs":["https://www.instagram.com/avto_malyar_sko_petropavlovsk/","https://2gis.kz/petropavlovsk/firm/70000001090564272"]}
+</script>
+<style>
+@font-face{font-family:G;src:url(assets/fonts/geist-cyrillic-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:G;src:url(assets/fonts/geist-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2212}
+:root{--bg:#F5F6F7;--ink:#0E1012;--mid:#666D74;--line:#E1E4E7;--y:#FFE81A;--r:32px;--pad:clamp(16px,2.8vw,40px);--gap:clamp(110px,13vw,200px);--ease:cubic-bezier(.22,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.5 G,Arial,sans-serif;letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+main{overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;letter-spacing:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+ul,ol{list-style:none}
+:focus-visible{outline:2px solid var(--ink);outline-offset:4px;border-radius:8px}
+.w{padding-inline:var(--pad)}
+.sec{padding-top:var(--gap)}
+h2{font-weight:500;font-size:clamp(42px,6vw,92px);line-height:1;letter-spacing:-.055em;text-wrap:balance}
+h3{font-weight:500;font-size:clamp(24px,2vw,30px);line-height:1.12;letter-spacing:-.035em}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:20px 60px;align-items:end;margin-bottom:clamp(28px,3.6vw,52px)}
+.head p{color:var(--mid);font-size:18px;line-height:1.45}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;height:58px;padding:0 28px;border-radius:18px;background:var(--ink);color:#fff;font-weight:500;font-size:17px;white-space:nowrap;transition:background .25s,color .25s,transform .4s var(--ease)}
+.btn:hover{background:var(--y);color:var(--ink)}
+.btn:active{transform:scale(.97)}
+.btn.s{background:rgba(255,255,255,.75);color:var(--ink)}
+.btn.s:hover{background:#fff}
+
+/* шапка: под ссылками ездит лампа */
+.top{position:fixed;inset:0 0 auto;z-index:30;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:80px;padding-inline:var(--pad);transition:height .35s var(--ease),background .35s}
+.top.in{height:64px;background:rgba(245,246,247,.82);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.logo img{width:124px;height:auto;transition:width .35s var(--ease)}
+.top.in .logo img{width:98px}
+.links{position:relative;display:flex}
+.links a{padding:12px 18px;font-weight:450;font-size:16px}
+.lamp{position:absolute;bottom:2px;left:0;height:3px;width:40px;border-radius:3px;background:#fff;box-shadow:0 0 0 .5px rgba(0,0,0,.12),0 0 10px 2px rgba(255,232,26,.95),0 -10px 26px 4px rgba(255,232,26,.5);opacity:0;transition:transform .45s var(--ease),width .45s var(--ease),opacity .25s}
+.links.lit .lamp{opacity:1}
+.right{justify-self:end;display:flex;align-items:center;gap:22px;font-weight:500;font-variant-numeric:tabular-nums}
+.burger{display:none}
+
+/* первый экран: малярная камера */
+.hero{position:relative;height:100svh;min-height:660px;max-height:1020px;overflow:hidden;background:radial-gradient(75% 60% at 66% 40%,#fff 0,rgba(255,255,255,0) 70%),linear-gradient(#DFE3E6 0,#ECEEF0 56%,#D9DDE1 66%,#EFF1F2 88%,var(--bg))}
+.tube{position:absolute;top:-6%;width:7px;height:58%;border-radius:9px;background:#fff;box-shadow:0 0 18px 5px #fff,0 0 90px 30px rgba(255,255,255,.95)}
+.tube:nth-child(1){left:47%}.tube:nth-child(2){left:64%}.tube:nth-child(3){left:81%}
+.hero h1{position:absolute;left:var(--pad);top:clamp(92px,13svh,132px);font-weight:500;font-size:clamp(76px,min(10.4vw,19.6svh),190px);line-height:.86;letter-spacing:-.07em;margin-left:-.05em}
+.car{position:absolute;right:-.6vw;bottom:-2%;width:min(70vw,124svh,1280px);aspect-ratio:1440/920}
+.car img{width:100%;height:100%}
+.glare{position:absolute;inset:0;-webkit-mask:url(assets/img/car-mask.webp) 0 0/100% 100%;mask:url(assets/img/car-mask.webp) 0 0/100% 100%;mix-blend-mode:screen;pointer-events:none}
+.glare::before{content:"";position:absolute;inset:-10% -60%;background:linear-gradient(97deg,transparent 41%,rgba(255,255,255,.07) 45%,rgba(255,255,255,.5) 48.6%,rgba(255,255,255,.62) 49.3%,rgba(255,255,255,.12) 50.4%,transparent 54%,transparent 56%,rgba(255,255,255,.22) 58%,transparent 60%);transform:translateX(var(--gx,-30%))}
+.hero .low{position:absolute;left:var(--pad);bottom:clamp(22px,4.4svh,44px);width:min(370px,calc(100% - 2*var(--pad)))}
+.low p{font-size:19px;line-height:1.4;margin-bottom:24px}
+.low div{display:flex;gap:8px}
+.rate{position:absolute;right:var(--pad);top:104px;display:flex;align-items:center;gap:14px;line-height:1.25;font-size:15px}
+.rate b{font-weight:500;font-size:44px;letter-spacing:-.05em;line-height:1}
+
+/* краскопульт */
+.spray{position:relative;height:clamp(520px,88svh,860px);border-radius:var(--r);overflow:hidden;cursor:none;touch-action:pan-y;user-select:none;-webkit-user-select:none;background:#cfd2d3}
+.spray>img,.spray>canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:43% 60%;pointer-events:none}
+.ring{position:absolute;left:0;top:0;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.34),rgba(255,255,255,0) 68%);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.95),0 4px 24px rgba(0,0,0,.14);opacity:0;pointer-events:none;transition:opacity .25s}
+.ring.on{opacity:1}
+.seg{position:absolute;right:20px;bottom:20px;display:flex;padding:5px;border-radius:20px;background:rgba(255,255,255,.78);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);cursor:default}
+.seg button{height:48px;padding:0 24px;border-radius:15px;font-weight:500;transition:background .3s,color .3s}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+
+/* случаи */
+.cases{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.card{position:relative;border-radius:var(--r);overflow:hidden;background:#fff}
+.toy{display:flex;flex-direction:column}
+.toy .pics{position:relative;flex:1;min-height:clamp(360px,42vw,600px)}
+.toy .pics img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .7s,transform 1.4s var(--ease)}
+.toy .pics img.on{opacity:1;transform:none}
+.toy .txt{padding:28px 28px 26px}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.tabs button{padding-top:12px;color:var(--mid);font-weight:450;font-size:16px;position:relative;transition:color .3s}
+.tabs button::before,.tabs button::after{content:"";position:absolute;left:0;top:0;height:3px;border-radius:3px;width:100%;background:var(--line)}
+.tabs button::after{background:var(--ink);transform:scaleX(0);transform-origin:0 0}
+.tabs .on{color:var(--ink)}
+.tabs .on::after{transform:none;transition:transform .5s var(--ease)}
+.tabs.play .on::after{animation:fill 3.6s linear both}
+@keyframes fill{from{transform:scaleX(0)}}
+.spr{display:flex;flex-direction:column}
+.spr figure{position:relative;flex:1;min-height:240px}
+.spr figure+figure{margin-top:4px}
+.spr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.spr figcaption{position:absolute;left:14px;top:14px;padding:6px 14px;border-radius:12px;background:rgba(255,255,255,.88);font-weight:500;font-size:15px}
+.spr .txt{padding:26px 28px}
+.txt p{color:var(--mid);margin-top:8px}
+
+/* цвет */
+.color blockquote{font-weight:500;font-size:clamp(34px,5.1vw,80px);line-height:1.04;letter-spacing:-.052em;max-width:15em}
+.color blockquote span{color:#C3C8CC;transition:color .5s}
+.color blockquote span.on{color:var(--ink)}
+.color cite{display:block;font-style:normal;color:var(--mid);margin-top:26px}
+.chips{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:clamp(40px,5vw,72px)}
+.chips li{position:relative;aspect-ratio:3/4.4;border-radius:26px;overflow:hidden;transition:transform .7s var(--ease)}
+.chips li:hover{transform:translateY(-14px)}
+.chips img{width:100%;height:100%;object-fit:cover}
+.chips span{position:absolute;left:12px;bottom:12px;padding:6px 13px;border-radius:12px;background:rgba(255,255,255,.88);font-weight:500;font-size:15px}
+
+/* услуги */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(250px,23vw,330px);gap:16px}
+.bento>*{position:relative;border-radius:var(--r);overflow:hidden;background:#fff;padding:26px 28px;display:flex;flex-direction:column;justify-content:space-between}
+.bento p{color:var(--mid);max-width:23em;line-height:1.42}
+.bento img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.bento>*:hover img{transform:scale(1.035)}
+.ph h3,.ph p{position:relative;z-index:1;color:#fff}
+.ph p{color:rgba(255,255,255,.88)}
+.ph::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(12,14,16,.5),rgba(12,14,16,0) 38%,rgba(12,14,16,0) 52%,rgba(12,14,16,.66))}
+.b1{grid-column:span 6;grid-row:span 2}.b1 h3{font-size:clamp(40px,4.4vw,68px);letter-spacing:-.055em}.b1 p{font-size:19px}
+.b2,.b3{grid-column:span 3}.b4{grid-column:span 6}.b5,.b6,.b7{grid-column:span 4}
+.b5{background:linear-gradient(118deg,#D4D9DD 0,#F7F8F9 32%,#C6CCD1 52%,#EEF0F2 68%,#CDD3D7)}
+.b5 p{color:#444B51}
+.also{margin-top:26px;color:var(--mid);font-size:18px}
+
+/* ход ремонта */
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-inline:var(--pad);scroll-padding-inline:var(--pad);scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail li{flex:0 0 clamp(270px,27vw,400px);scroll-snap-align:start}
+.rail img{width:100%;aspect-ratio:4/4.9;object-fit:cover;border-radius:var(--r)}
+.rail h3{margin:20px 0 6px;display:flex;gap:.45em}
+.rail h3 i{font-style:normal;color:#A9B0B6}
+.rail p{color:var(--mid);max-width:20em}
+.arr{display:flex;gap:8px;justify-self:end}
+.arr button{width:58px;height:58px;border-radius:18px;background:#fff;display:grid;place-items:center;transition:background .25s}
+.arr button:hover{background:var(--y)}
+.arr svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* отзывы */
+.rev{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px clamp(40px,7vw,120px)}
+.sum{position:sticky;top:120px;align-self:start}
+.sum b{display:block;font-weight:500;font-size:clamp(130px,17vw,270px);line-height:.8;letter-spacing:-.075em;margin-left:-.05em}
+.sum p{margin:26px 0 24px;font-size:19px;color:var(--mid)}
+.sum .btn{background:#fff;color:var(--ink)}.sum .btn:hover{background:var(--y)}
+.rev li{padding:0 0 clamp(44px,5vw,76px);transition:opacity .5s;opacity:.3}
+.rev li.on{opacity:1}
+.rev q{quotes:none;display:block;font-weight:450;font-size:clamp(23px,2.25vw,34px);line-height:1.22;letter-spacing:-.038em}
+.rev small{display:block;margin-top:16px;font-size:16px;color:var(--mid)}
+
+/* контакты */
+.ct{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.map{grid-column:span 7;grid-row:span 2;position:relative;min-height:620px;border-radius:var(--r);overflow:hidden;background:#EEF0F2}
+.map>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pin{position:absolute;left:50%;top:51.25%;width:0;height:0}
+.pin::before{content:"";position:absolute;left:-13px;top:-13px;width:26px;height:26px;border-radius:50%;background:var(--ink);border:7px solid var(--y);box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.pin span{position:absolute;left:0;bottom:26px;transform:translateX(-50%);padding:14px 20px 12px;border-radius:20px;background:#fff;box-shadow:0 14px 40px rgba(14,16,18,.14)}
+.pin img{width:104px;max-width:none;height:auto}
+.map small{position:absolute;right:16px;bottom:12px;font-size:12px;color:var(--mid)}
+.adr,.tel{grid-column:span 5;border-radius:var(--r);padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:36px}
+.adr{background:var(--y)}
+.adr h2{font-size:clamp(40px,4.3vw,66px)}
+.adr p{max-width:22em}
+.tel{background:#fff}
+.tel .n{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.tel .n:first-child{padding-top:0}
+.tel .n a:first-child{font-weight:500;font-size:clamp(23px,2.1vw,31px);letter-spacing:-.045em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tel .n a:last-child{height:42px;padding:0 17px;border-radius:14px;background:var(--bg);display:flex;align-items:center;font-weight:500;font-size:15px;transition:background .25s}
+.tel .n a:last-child:hover{background:var(--y)}
+.tel dl{display:grid;grid-template-columns:1fr 1fr;gap:20px;font-size:16px;line-height:1.4}
+.tel dt{color:var(--mid)}
+.foot{display:flex;flex-wrap:wrap;gap:14px 32px;justify-content:space-between;align-items:center;padding-block:44px 36px;color:var(--mid);font-size:15px}
+.foot img{width:104px;height:auto}
+.foot a{color:var(--ink)}
+
+.up{opacity:0;transform:translateY(36px)}
+.up.in{opacity:1;transform:none;transition:opacity .9s var(--ease),transform 1.1s var(--ease)}
+.js .hero h1 span{display:inline-block;transform:translateY(.28em);opacity:0;animation:rise 1.1s var(--ease) .1s forwards}
+.js .hero h1 span+br+span{animation-delay:.2s}
+.js .car{opacity:0;transform:translateX(9%);animation:rise 1.5s var(--ease) .25s forwards}
+.js .low,.js .rate{opacity:0;animation:rise 1s var(--ease) .7s forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+
+@media(max-width:1100px){
+ .links a{padding-inline:11px;font-size:15px}
+ .top{grid-template-columns:auto 1fr auto}.links{justify-self:center}
+ .chips{gap:8px}.chips span{left:8px;bottom:8px;padding:5px 10px;font-size:14px}
+ .bento{grid-auto-rows:270px}
+ .b1{grid-column:span 12;grid-row:span 2}.b2,.b3{grid-column:span 6}.b4{grid-column:span 12}.b5,.b6{grid-column:span 6}.b7{grid-column:span 12}
+ .map{grid-column:span 12;min-height:520px}.adr,.tel{grid-column:span 6}
+ .cases{grid-template-columns:1fr}
+ .spr{display:grid;grid-template-columns:1fr 1fr;gap:0 4px}.spr figure{height:340px}.spr figure+figure{margin:0}.spr .txt{grid-column:span 2}
+ .hero .low{width:330px}
+}
+@media(max-width:1100px) and (min-width:761px){
+ .hero{height:min(100svh,960px)}
+ .car{width:97vw;right:-1vw;bottom:7%}
+ .hero h1{font-size:17vw}
+ .hero .low{width:auto;right:var(--pad);display:flex;align-items:end;justify-content:space-between;gap:24px}.low p{margin:0;max-width:21em}
+ .hero h1{font-size:16.4vw}.hero .rate{top:108px}
+}
+@media(max-width:760px){
+ :root{--r:24px;--gap:108px}
+ body{font-size:16px}
+ .top,.top.in{height:64px;grid-template-columns:1fr auto auto}
+ .logo img,.top.in .logo img{width:96px}
+ .right .num{display:none}
+ .burger{display:flex;align-items:center;height:42px;padding:0 16px;border-radius:14px;background:var(--ink);color:#fff;font-weight:500;position:relative;z-index:2}
+ .links{position:fixed;inset:0;width:100%;justify-self:stretch;height:100dvh;flex-direction:column;justify-content:flex-end;padding:0 var(--pad) 40px;background:var(--bg);opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+ .links a{padding:9px 0;font-size:44px;font-weight:500;letter-spacing:-.055em;line-height:1.05}
+ .lamp{display:none}
+ .top.open{background:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+ .top.open .links{opacity:1;visibility:visible}
+ .top.open .logo{position:relative;z-index:2}
+ .hero{height:auto;min-height:0;max-height:none;padding:88px var(--pad) 0;display:flex;flex-direction:column;background:radial-gradient(120% 40% at 60% 70%,#fff 0,rgba(255,255,255,0) 70%),linear-gradient(#E1E5E8 0,#ECEEF0 62%,#DCE0E3 76%,#EFF1F2 92%,var(--bg))}
+ .hero h1{position:static;font-size:20.4vw;line-height:.88}
+ .hero .low{position:static;width:auto;margin-top:24px}
+ .low p{font-size:18px;margin-bottom:20px}
+ .low .btn{flex:1 1 auto;padding-inline:18px}
+ .car{position:relative;right:auto;bottom:auto;width:108vw;margin:26px 0 0 calc(var(--pad)*-1 - 7vw)}
+ .hero .rate{position:static;order:3;margin-top:-6px;padding-bottom:10px}
+ .tube{height:70%}.tube:nth-child(1){left:14%;top:26%}.tube:nth-child(2){left:52%;top:26%}.tube:nth-child(3){left:88%;top:26%}
+ .tube{height:36%;opacity:.8;z-index:0}.hero>*:not(.tube){z-index:1}
+ .head{grid-template-columns:1fr}.head p{font-size:17px}
+ .spray{height:118vw;max-height:620px}
+ .seg{left:12px;right:12px;bottom:12px}.seg button{flex:1;text-align:center;padding:0}
+ .toy .pics{min-height:82vw}.toy .txt,.spr .txt{padding:22px 20px}
+ .tabs button{font-size:14px;line-height:1.3}
+ .spr figure{height:56vw;min-height:0}
+ .chips{display:flex;overflow-x:auto;margin-inline:calc(var(--pad)*-1);padding-inline:var(--pad);scroll-snap-type:x mandatory;scroll-padding:var(--pad);scrollbar-width:none}
+ .chips li{flex:0 0 40vw;border-radius:22px;scroll-snap-align:start}
+ .bento{display:flex;flex-direction:column;gap:12px}
+ .bento>*{min-height:200px;padding:22px 20px;gap:40px}.bento .ph{min-height:300px}.bento .b1{min-height:440px}
+ .arr{display:none}
+ .rail{gap:12px}.rail li{flex-basis:74vw}
+ .rev{grid-template-columns:1fr}.sum{position:static}.sum b{font-size:44vw}
+ .ct{display:flex;flex-direction:column;gap:12px}.map{min-height:420px}.adr,.tel{padding:24px 20px}
+ .adr h2{font-size:12.4vw}
+}
+@media(max-width:385px){.low .btn{padding-inline:12px;font-size:16px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01s!important;animation-delay:0s!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+
+<header class="top" id="top">
+  <a class="logo" href="#start" aria-label="Центр, автомалярный цех. В начало"><img src="assets/img/logo-light.svg" alt="" width="124" height="53"></a>
+  <nav class="links" aria-label="Разделы">
+    <a href="#raboty">До и после</a><a href="#uslugi">Услуги</a><a href="#etapy">Ход ремонта</a><a href="#otzyvy">Отзывы</a><a href="#kontakty">Контакты</a>
+    <span class="lamp" aria-hidden="true"></span>
+  </nav>
+  <div class="right"><a class="num" href="tel:+77074052172">+7 707 405 21 72</a><button class="burger" type="button" aria-expanded="false">Меню</button></div>
+</header>
+
+<main id="start">
+<section class="hero" id="hero">
+  <i class="tube"></i><i class="tube"></i><i class="tube"></i>
+  <h1><span>Попадаем</span><br><span>в цвет</span></h1>
+  <div class="low">
+    <p>Красим авто и ремонтируем кузов в Петропавловске. От одной вмятины до полного окраса, есть рассрочка.</p>
+    <div>
+      <a class="btn" href="https://wa.me/77074052172?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9D%D1%83%D0%B6%D0%B5%D0%BD%20%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82%20%D0%B8%D0%BB%D0%B8%20%D0%BF%D0%BE%D0%BA%D1%80%D0%B0%D1%81%D0%BA%D0%B0%20%D0%B0%D0%B2%D1%82%D0%BE.">Написать в WhatsApp</a>
+      <a class="btn s" href="tel:+77074052172">Позвонить</a>
+    </div>
+  </div>
+  <div class="car"><img src="assets/img/car.webp" alt="Чёрный Infiniti FX с глубоким глянцем" width="1440" height="920" fetchpriority="high"><div class="glare"></div></div>
+  <a class="rate" href="https://2gis.kz/petropavlovsk/firm/70000001090564272/tab/reviews"><b>4,8</b><span>рейтинг в 2ГИС<br>55 оценок</span></a>
+</section>
+
+<section class="sec w" id="raboty">
+  <div class="head up">
+    <h2>Закрасьте вмятину сами</h2>
+    <p>Белый седан приехал с ободранной аркой. Ведите по фото, как краскопультом: под краской то же крыло после ремонта.</p>
+  </div>
+  <div class="spray" id="pad">
+    <img src="assets/img/do.webp" alt="До: ободранная и помятая арка заднего крыла">
+    <canvas id="cv" width="1186" height="820" role="img" aria-label="После: арка восстановлена и окрашена в белый"></canvas>
+    <div class="ring" id="ring"></div>
+    <div class="seg" id="seg"><button type="button" id="rst" aria-pressed="true">До</button><button type="button" id="all" aria-pressed="false">После</button></div>
+  </div>
+
+  <div class="cases">
+    <article class="card toy up">
+      <div class="pics">
+        <img class="on" src="assets/img/to-1.webp" alt="Toyota с разбитым задним крылом">
+        <img src="assets/img/to-2.webp" alt="Заднее крыло срезано, виден каркас кузова">
+        <img src="assets/img/to-3.webp" alt="Новое белое крыло с ровными зазорами">
+      </div>
+      <div class="txt">
+        <h3>Toyota после удара в заднее крыло</h3>
+        <div class="tabs" id="tabs"><button type="button" class="on">Приехала</button><button type="button">Срезали повреждённое</button><button type="button">Собрали и покрасили</button></div>
+      </div>
+    </article>
+    <article class="card spr up">
+      <figure><img src="assets/img/sp-1.webp" alt="Mercedes Sprinter с обгоревшим капотом" loading="lazy"><figcaption>До</figcaption></figure>
+      <figure><img src="assets/img/sp-2.webp" alt="Тот же Sprinter после ремонта, фары горят" loading="lazy"><figcaption>После</figcaption></figure>
+      <div class="txt"><h3>Mercedes Sprinter после пожара</h3></div>
+    </article>
+  </div>
+</section>
+
+<section class="sec w color">
+  <blockquote id="say">В цвет попали. Хотя это был серебристый металлик. Говорят, сложно подобрать. Не отличить, что была вмятина</blockquote>
+  <cite>S М, отзыв в 2ГИС, 24 апреля 2026</cite>
+  <ul class="chips" aria-label="Цвета с наших работ">
+    <li><img src="assets/img/c-white.webp" alt="Белый кузов" loading="lazy"><span>Белый</span></li>
+    <li><img src="assets/img/c-silver.webp" alt="Серебристый капот" loading="lazy"><span>Серебро</span></li>
+    <li><img src="assets/img/c-graphite.webp" alt="Графитовое крыло" loading="lazy"><span>Графит</span></li>
+    <li><img src="assets/img/c-black.webp" alt="Чёрная дверь с отражением" loading="lazy"><span>Чёрный</span></li>
+    <li><img src="assets/img/c-blue.webp" alt="Синий капот" loading="lazy"><span>Синий</span></li>
+    <li><img src="assets/img/c-red.webp" alt="Красный капот" loading="lazy"><span>Красный</span></li>
+  </ul>
+</section>
+
+<section class="sec w" id="uslugi">
+  <div class="head up"><h2>Что делаем с кузовом</h2></div>
+  <div class="bento">
+    <article class="b1 ph up"><img src="assets/img/s-paint.webp" alt="Бампер и седан в покрасочной камере" loading="lazy"><h3>Покраска</h3><p>В профессиональной камере с сушкой при 100 градусах. Отдельные детали или машина целиком.</p></article>
+    <article class="b2 up"><h3>Рихтовка и вмятины</h3><p>Выравниваем металл любой сложности и готовим деталь под окрас.</p></article>
+    <article class="b3 ph up"><img src="assets/img/s-weld.webp" alt="Мастер работает с порогом, летят искры" loading="lazy"><h3>Сварка</h3><p>Днище, пороги и арки.</p></article>
+    <article class="b4 ph up"><img src="assets/img/s-bumper.webp" alt="Окрашенный серебристый бампер" loading="lazy"><h3>Ремонт бамперов</h3><p>Паяем трещины и разрывы, затем красим.</p></article>
+    <article class="b5 up"><h3>Полировка</h3><p>Кузов полностью или частично, фары.</p></article>
+    <article class="b6 up"><h3>Геометрия после ДТП</h3><p>Восстанавливаем геометрию кузова после удара.</p></article>
+    <article class="b7 ph up"><img src="assets/img/s-truck.webp" alt="Белая кабина тягача MAN" loading="lazy"><h3>Грузовые</h3><p>Кузовной ремонт грузовых автомобилей.</p></article>
+  </div>
+  <p class="also">Ещё восстанавливаем и красим диски, покрываем кузов раптором, обрабатываем днище и арки антикором.</p>
+</section>
+
+<section class="sec" id="etapy">
+  <div class="head w up"><h2>Как машина проходит цех</h2><div class="arr"><button type="button" aria-label="Назад" data-d="-1"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" aria-label="Вперёд" data-d="1"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+  <ol class="rail" id="rail" tabindex="0" aria-label="Этапы ремонта">
+    <li><img src="assets/img/p-1.webp" alt="Крыло, зачищенное до металла"><h3><i>1</i>Металл</h3><p>Режем, варим и рихтуем, пока форма не станет ровной.</p></li>
+    <li><img src="assets/img/p-2.webp" alt="Кузов с зашлифованной шпатлёвкой"><h3><i>2</i>Подготовка</h3><p>Шпатлюем, шлифуем и грунтуем место ремонта.</p></li>
+    <li><img src="assets/img/p-3.webp" alt="Седан, укрытый плёнкой и бумагой"><h3><i>3</i>Укрывка</h3><p>Закрываем стёкла, фары и соседние детали.</p></li>
+    <li><img src="assets/img/p-4.webp" alt="Белый седан в покрасочной камере"><h3><i>4</i>Покраска</h3><p>Подбираем краску в цвет и наносим в камере.</p></li>
+    <li><img src="assets/img/p-5.webp" alt="Бампер под красной сушильной лампой"><h3><i>5</i>Сушка</h3><p>Сушим, собираем и отдаём машину.</p></li>
+  </ol>
+</section>
+
+<section class="sec w rev" id="otzyvy">
+  <div class="sum"><b>4,8</b><p>55 оценок и 43 отзыва в 2ГИС</p><a class="btn" href="https://2gis.kz/petropavlovsk/firm/70000001090564272/tab/reviews">Читать все отзывы</a></div>
+  <ul id="revs">
+    <li class="on"><q>Подобрали краску и покрасили за 3 дня (крыло и две двери по юбку), по цене взяли прям недорого.</q><small>Ильяс Кусаинов, 20 апреля 2026</small></li>
+    <li><q>Загонял машину на полный покрас. Нареканий нет, все сделали в срок и по работе вопросов нет.</q><small>Fresh Fresh, 26 марта 2026</small></li>
+    <li><q>Убрали вмятину на машине, всё сделали аккуратно и профессионально. Результатом остались очень довольны</q><small>Диана Мурзатаева, 5 ноября 2026</small></li>
+    <li><q>Покрасили бампер не снимая, качественно, и оперативно как и обещали по срокам</q><small>Валерий Махов, 24 апреля 2026</small></li>
+    <li><q>Загонял машину после ДТП, все сделали качественно, в обговоренные сроки</q><small>Петя Тытенок, 17 декабря 2025</small></li>
+    <li><q>Работа сделана прекрасно, зазоры выставлены хорошо, спасибо ребятам за проделанную работу.</q><small>Dragon Hooted, 7 октября 2026</small></li>
+  </ul>
+</section>
+
+<section class="sec w" id="kontakty">
+  <div class="ct">
+    <div class="map"><img src="assets/img/map.svg" alt="Карта: улица Амангельды, 154" loading="lazy"><a class="pin" href="https://2gis.kz/petropavlovsk/firm/70000001090564272" aria-label="Открыть «Центр» в 2ГИС"><span><img src="assets/img/logo-light.svg" alt="" width="104" height="44"></span></a><small>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></small></div>
+    <div class="adr"><div><h2>Амангельды, 154</h2><p style="margin-top:16px">Петропавловск. Остановка «Конституции Казахстана», 2&nbsp;минуты пешком.</p></div><div><a class="btn" href="https://2gis.kz/petropavlovsk/firm/70000001090564272">Маршрут в 2ГИС</a></div></div>
+    <div class="tel">
+      <div>
+        <div class="n"><a href="tel:+77074052172">+7 707 405 21 72</a><a href="https://wa.me/77074052172">WhatsApp</a></div>
+        <div class="n"><a href="tel:+77474260877">+7 747 426 08 77</a><a href="https://wa.me/77474260877">WhatsApp</a></div>
+      </div>
+      <dl><div><dt>Работаем</dt><dd>Круглосуточно, по предварительной записи</dd></div><div><dt>Оплата</dt><dd>Карта, наличные, перевод, QR, рассрочка</dd></div></dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot w">
+  <img src="assets/img/logo-light.svg" alt="Центр, автомалярный цех" width="104" height="44">
+  <a href="https://www.instagram.com/avto_malyar_sko_petropavlovsk/">@avto_malyar_sko_petropavlovsk</a>
+  <span>Демо сайта от <a href="https://highszn.com/ru/">HIGH SZN</a></span>
+</footer>
+
+<script>
+(function(){
+var $=function(s,c){return (c||document).querySelector(s)},$$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* шапка */
+var top=$('#top'),lk=$('.links'),lamp=$('.lamp'),bg=$('.burger');
+$$('a',lk).forEach(function(a){a.addEventListener('pointerenter',function(){lk.classList.add('lit');lamp.style.width=a.offsetWidth-36+'px';lamp.style.transform='translateX('+(a.offsetLeft+18)+'px)'});a.addEventListener('click',function(){menu(false)})});
+lk.addEventListener('pointerleave',function(){lk.classList.remove('lit')});
+function menu(o){top.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.textContent=o?'Закрыть':'Меню';document.body.style.overflow=o?'hidden':''}
+bg.addEventListener('click',function(){menu(!top.classList.contains('open'))});
+addEventListener('keydown',function(e){if(e.key==='Escape')menu(false)});
+
+/* лампа скользит по лаку: сначала сама, потом за курсором и прокруткой */
+var hero=$('#hero'),gl=$('.glare'),gx=-34,to=-34,live=false;
+function glide(){gx+=(to-gx)*.07;gl.style.setProperty('--gx',gx.toFixed(2)+'%');if(Math.abs(to-gx)>.03)requestAnimationFrame(glide);else live=false}
+function aim(v){to=v;if(!live){live=true;requestAnimationFrame(glide)}}
+if(calm)gl.style.setProperty('--gx','2%');else{setTimeout(function(){aim(8)},900);
+ hero.addEventListener('pointermove',function(e){if(e.pointerType==='mouse')aim((e.clientX/innerWidth-.62)*50)})}
+
+/* слова отзыва проявляются при прокрутке */
+var say=$('#say');say.innerHTML=say.textContent.split(' ').map(function(w){return '<span>'+w+'</span>'}).join(' ');var ws=$$('span',say),rl=$$('#revs li');
+var sy=-1;
+function onScroll(){var y=scrollY;if(y===sy)return;sy=y;top.classList.toggle('in',y>40);
+ var r=say.getBoundingClientRect(),p=calm?1:(innerHeight*.86-r.top)/(r.height+innerHeight*.28);ws.forEach(function(s,i){s.classList.toggle('on',p>i/ws.length)});
+ if(!calm&&innerWidth<=760&&y<900)aim(-22+y*.09);
+ var best=0,bd=1e9;rl.forEach(function(l,i){var q=l.getBoundingClientRect(),d=Math.abs(q.top+q.height*.35-innerHeight*.42);if(d<bd){bd=d;best=i}});rl.forEach(function(l,i){l.classList.toggle('on',i===best)})}
+addEventListener('scroll',function(){requestAnimationFrame(onScroll)},{passive:true});addEventListener('resize',function(){sy=-1;onScroll()});onScroll();
+
+if('IntersectionObserver' in window){var up=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');up.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});$$('.up').forEach(function(e){up.observe(e)})}else $$('.up').forEach(function(e){e.classList.add('in')});
+
+/* Toyota: три кадра */
+var tb=$$('#tabs button'),pc=$$('.toy .pics img'),tw=$('#tabs'),tt,cur=0;
+function show(i){cur=i;tb.forEach(function(b,k){b.classList.toggle('on',k===i)});pc.forEach(function(b,k){b.classList.toggle('on',k===i)})}
+tb.forEach(function(b,i){b.addEventListener('click',function(){clearInterval(tt);tt=0;tw.classList.remove('play');show(i)})});
+if(!calm&&'IntersectionObserver' in window){var on=false;new IntersectionObserver(function(e){if(e[0].isIntersecting&&!on){on=true;tw.classList.add('play');tt=setInterval(function(){show((cur+1)%3)},3600)}else if(!e[0].isIntersecting&&tt){clearInterval(tt);tt=0;on=false;tw.classList.remove('play')}},{threshold:.4}).observe($('.toy'))}
+
+/* этапы */
+var rail=$('#rail');$$('.arr button').forEach(function(b){b.addEventListener('click',function(){rail.scrollBy({left:b.dataset.d*(rail.firstElementChild.offsetWidth+16),behavior:calm?'auto':'smooth'})})});
+
+/* краскопульт: маска поверх фото «до» */
+var pad=$('#pad'),cv=$('#cv'),cx=cv.getContext('2d'),W=cv.width,H=cv.height,ring=$('#ring'),FX=.43,FY=.6;
+var m=document.createElement('canvas');m.width=W;m.height=H;var mx=m.getContext('2d'),after=new Image(),ready=false,dirty=false,job=0,k=1,ox=0,oy=0,R=90,last=null;
+after.onload=function(){ready=true;draw()};after.src='assets/img/posle.webp';
+function fit(){var w=pad.clientWidth,h=pad.clientHeight;k=Math.max(w/W,h/H);ox=(w-W*k)*FX;oy=(h-H*k)*FY;R=Math.max(54,Math.min(w*.075,104))/k;ring.style.width=ring.style.height=2*R*k+'px';ring.style.margin=-R*k+'px'}
+fit();addEventListener('resize',fit);
+function draw(){dirty=false;if(!ready)return;cx.globalCompositeOperation='source-over';cx.clearRect(0,0,W,H);cx.drawImage(m,0,0);cx.globalCompositeOperation='source-in';cx.drawImage(after,0,0,W,H)}
+function later(){if(!dirty){dirty=true;requestAnimationFrame(draw)}}
+function dab(x,y,r){var g=mx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,'rgba(0,0,0,.8)');g.addColorStop(.6,'rgba(0,0,0,.42)');g.addColorStop(1,'rgba(0,0,0,0)');mx.fillStyle=g;mx.fillRect(x-r,y-r,r*2,r*2);later()}
+function line(a,b,r){var n=Math.max(1,Math.ceil(Math.hypot(b[0]-a[0],b[1]-a[1])/(r*.18)));for(var i=1;i<=n;i++)dab(a[0]+(b[0]-a[0])*i/n,a[1]+(b[1]-a[1])*i/n,r)}
+function at(e){var q=pad.getBoundingClientRect(),x=e.clientX-q.left,y=e.clientY-q.top;return [(x-ox)/k,(y-oy)/k,x,y]}
+function mark(x,y){ring.style.transform='translate('+x+'px,'+y+'px)'}
+function state(a){$('#all').setAttribute('aria-pressed',a);$('#rst').setAttribute('aria-pressed',!a)}
+function inSeg(e){return e.target.closest&&e.target.closest('#seg')}
+pad.addEventListener('pointerdown',function(e){if(inSeg(e))return;job++;last=at(e);dab(last[0],last[1],R)});
+pad.addEventListener('pointermove',function(e){if(e.pointerType==='mouse'&&!e.movementX&&!e.movementY)return;if(inSeg(e)){ring.classList.remove('on');last=null;return}job++;var p=at(e);mark(p[2],p[3]);ring.classList.add('on');if(last)line(last,p,R);last=p});
+['pointerleave','pointercancel','pointerup'].forEach(function(n){pad.addEventListener(n,function(e){if(n==='pointerup'&&e.pointerType==='mouse')return;last=null;ring.classList.remove('on')})});
+function run(path,ms,r,end){var id=++job,t0=performance.now(),L=[0],p=path[0],i;for(i=1;i<path.length;i++)L.push(L[i-1]+Math.hypot(path[i][0]-path[i-1][0],path[i][1]-path[i-1][1]));
+ var T=L[L.length-1];ring.classList.add('on');
+ (function f(t){if(id!==job)return;var u=Math.min(1,Math.max(0,(t-t0)/ms))*T,i=1;while(i<L.length-1&&L[i]<u)i++;var c=(u-L[i-1])/((L[i]-L[i-1])||1),q=[path[i-1][0]+(path[i][0]-path[i-1][0])*c,path[i-1][1]+(path[i][1]-path[i-1][1])*c];
+  line(p,q,r);p=q;mark(q[0]*k+ox,q[1]*k+oy);if(u<T)requestAnimationFrame(f);else{ring.classList.remove('on');end&&end()}})(t0)}
+$('#all').addEventListener('click',function(){state(true);function full(){mx.fillStyle='#000';mx.fillRect(0,0,W,H);later()}if(calm){job++;return full()}var x0=-ox/k,x1=x0+pad.clientWidth/k,z=[],i=0;for(var y=20;y<H+90;y+=150,i++)z.push(i%2?[x1+60,y]:[x0-60,y],i%2?[x0-60,y]:[x1+60,y]);run(z,1500,160,full)});
+$('#rst').addEventListener('click',function(){job++;state(false);ring.classList.remove('on');mx.clearRect(0,0,W,H);later()});
+if('IntersectionObserver' in window&&!calm){var io=new IntersectionObserver(function(e){if(!e[0].isIntersecting)return;io.disconnect();setTimeout(function(){if(job)return;var x0=-ox/k,x1=(pad.clientWidth-ox)/k,d=x1-x0,a=x0+d*.72,r=Math.min(130,d*.14);x1+=60;run([[x1,40],[a+40,70],[x1,190],[a,260],[x1,360],[a-20,470],[x1,540],[a,660],[x1,700],[a+40,820]],2100,r)},300)},{threshold:.45});io.observe(pad)}
+})();
+</script>
+</body>
+</html>
